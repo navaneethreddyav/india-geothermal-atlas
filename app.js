@@ -4,6 +4,7 @@ const pageSize = 7;
 const alphabet = new Intl.Collator("en", { numeric: true });
 let sites = [];
 let regions = {};
+let webSources = {};
 let filtered = [];
 let page = 1;
 let map;
@@ -48,11 +49,13 @@ function openSite(site) {
     item.append(element("dt", label), element("dd", value));
     metrics.append(item);
   }
-  const content = [title, location, metrics];
+  const content = [title, location, metrics, mapsLink(site, true)];
   for (const [heading, text] of [
     ["About this site", profile.about],
     ["Geological origin", profile.origin],
     ["Significance", profile.significance],
+    ["Historical field measurements", profile.measurement?.text],
+    ["Atlas coverage", profile.coverage],
     [context?.title, context?.text],
     ["Source discrepancy", site.note]
   ]) {
@@ -61,13 +64,36 @@ function openSite(site) {
     section.append(element("h3", heading), element("p", text));
     content.push(section);
   }
+  if (profile.online?.length) {
+    const section = element("section", "", "detail-section");
+    const list = element("ul", "", "online-sources");
+    for (const evidence of profile.online) {
+      const reference = webSources[evidence.source];
+      if (!reference) continue;
+      const item = element("li");
+      const link = element("a", reference.label);
+      link.href = reference.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      item.append(element("p", evidence.text), link);
+      list.append(item);
+    }
+    section.append(element("h3", "Additional sources"), list);
+    content.push(section);
+  }
   const citations = [];
-  if (profile.pages) citations.push("Site notes on PDF pp. " + profile.pages);
-  if (site.indexPage) citations.push("Locality index on PDF p. " + site.indexPage);
-  if (context) citations.push("Regional setting on PDF pp. " + context.pages);
+  const cite = (label, pages) => {
+    if (!pages) return;
+    const abbreviation = /^\d+$/.test(String(pages)) ? "p." : "pp.";
+    citations.push(label + " " + abbreviation + " " + pages);
+  };
+  cite("Site notes", profile.pages);
+  cite("Measurements", profile.measurement?.pages);
+  cite("Locality index", site.indexPage);
+  cite("Regional setting", context?.pages);
   const source = element("p", "Coordinates from workbook row " + site.row + ". " +
-    (citations.length ? citations.join(". ") + " in GSI’s Geothermal Atlas of India (2022)." : ""), "source-note");
-  get("site-content").replaceChildren(...content, source, mapsLink(site, true));
+    (citations.length ? "GSI’s Geothermal Atlas of India (2022), PDF " + citations.join(" · ") + "." : ""), "source-note");
+  get("site-content").replaceChildren(...content, source);
   if (!dialog.open) dialog.showModal();
   dialog.scrollTop = 0;
   if (locationHash() !== site.id) history.replaceState(null, "", "#site=" + site.id);
@@ -207,7 +233,7 @@ async function initialize() {
   try {
     const response = await fetch("sites.json");
     if (!response.ok) throw new Error("HTTP " + response.status);
-    ({ sites, regions } = await response.json());
+    ({ sites, regions, webSources = {} } = await response.json());
     sites.forEach(site => {
       site.names = [site.name, ...(site.aliases || [])].map(normalize);
       const springTerms = site.kind.includes("spring") ? "hot springs" : "";

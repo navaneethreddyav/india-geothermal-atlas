@@ -91,6 +91,9 @@ dialog::backdrop { background: #11291fb0; }
 .detail-section { margin-top: 16px; }
 .detail-section h3 { font-size: .96rem; margin-bottom: 4px; }
 .detail-section p { font-size: .89rem; line-height: 1.58; }
+.online-sources { display: grid; gap: 8px; list-style: none; padding: 0; margin: 0; }
+.online-sources li { border-left: 2px solid #c5dbce; background: #f1f5ee; padding: 9px 11px; }
+.online-sources a { display: inline-block; color: var(--green); font-size: .78rem; font-weight: 650; margin-top: 4px; text-underline-offset: 2px; overflow-wrap: anywhere; }
 .source-note { margin-block: 16px; padding-top: 11px; border-top: 1px solid var(--line); color: var(--muted); }
 .maps-main { display: inline-flex; gap: 12px; align-items: center; background: var(--green); color: #fff; padding: 10px 13px; border-radius: 7px; text-decoration: none; font-size: .88rem; font-weight: 650; }
 @media (max-width: 1000px) { .wrap { width: calc(100% - 48px); } }
