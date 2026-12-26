@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore India's geothermal springs, wells and mud volcanoes with source notes and coordinate-based Google Maps links.">
+  <title>India Geothermal Atlas</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/leaflet.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="./"><img src="assets/mark.svg" alt="" width="37" height="37"><span>India Geothermal Atlas</span></a>
+      <nav aria-label="Main navigation"><a href="#explore">Explore</a><a href="#sources">Sources</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <h1 id="hero-title">India’s hot springs</h1>
+        <p>Explore geothermal sites across India, from Himalayan springs to the mud volcanoes of the Andaman Islands.</p>
+        <a class="hero-link" href="#explore">Explore the atlas <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <section id="explore" class="wrap explorer" aria-labelledby="explore-title">
+      <div class="explore-top">
+        <h2 id="explore-title">Explore the sites</h2>
+        <p id="inventory"></p>
+      </div>
+      <div class="filters">
+        <div class="search-field">
+          <img src="assets/search.svg" alt="" width="19" height="19">
+          <label class="sr-only" for="search">Search geothermal sites</label>
+          <input type="search" id="search" placeholder="Spring, region, or coordinates" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="select-field"><label class="sr-only" for="region">Region</label><select id="region"><option value="">All regions</option></select></div>
+        <div class="select-field"><label class="sr-only" for="kind">Site type</label><select id="kind"><option value="">All site types</option></select></div>
+        <button type="button" id="clear" class="subtle" hidden>Reset filters</button>
+      </div>
+      <noscript><p>Enable JavaScript to search the atlas and view the map.</p></noscript>
+      <p id="load-error" role="alert" hidden>The site data could not be loaded. Reload this page to try again.</p>
+      <div class="atlas-grid">
+        <div class="results">
+          <div class="results-heading"><h3>Locations</h3><span id="result-count" role="status"></span></div>
+          <div id="results" class="results-list"></div>
+          <div id="pagination" class="pagination" hidden>
+            <button type="button" class="subtle" id="previous">← Previous</button>
+            <span id="page-count"></span>
+            <button type="button" class="subtle" id="next">Next →</button>
+          </div>
+        </div>
+        <div class="map-panel" id="map-panel">
+          <div class="map-heading"><h3>Site map</h3><button id="fit-map" class="subtle" type="button" disabled>Fit results</button></div>
+          <div id="map" aria-label="Interactive map of geothermal sites"></div>
+          <p id="map-message" class="map-message">Select a marker or open a location from the list.</p>
+        </div>
+      </div>
+    </section>
+    <section id="sources" class="sources">
+      <div class="wrap source-grid">
+        <h2>Sources</h2>
+        <div>
+          <p><strong>Locations.</strong> The supplied 2026 workbook provides the names and coordinates. Each Google Maps link uses the latitude and longitude from its individual row. Coordinate accuracy and site access have not been independently verified. Profiles flag confirmed differences from the GSI atlas.</p>
+          <p><strong>Geothermal notes.</strong> Site measurements and summaries cite the Geological Survey of India’s <cite>Geothermal Atlas of India</cite> (2022). Page numbers refer to the supplied PDF, counting the cover as page 1. Regional notes describe the wider geothermal setting. The header image is an illustration.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>India Geothermal Atlas</span><a href="#explore">Back to the atlas ↑</a></footer>
+  <dialog id="site-dialog" aria-labelledby="site-title">
+    <div class="dialog-bar"><span>Geothermal site</span><button type="button" class="subtle" id="close-site" aria-label="Close site details">✕</button></div>
+    <div id="site-content"></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,252 @@
+const get = id => document.getElementById(id);
+const dialog = get("site-dialog");
+const pageSize = 7;
+const alphabet = new Intl.Collator("en", { numeric: true });
+let sites = [];
+let regions = {};
+let filtered = [];
+let page = 1;
+let map;
+let markers;
+
+function element(tag, content, className) {
+  const node = document.createElement(tag);
+  if (content) node.textContent = content;
+  if (className) node.className = className;
+  return node;
+}
+
+function normalize(value) {
+  return value.toLowerCase().normalize("NFKD").replace(/\p{Diacritic}/gu, "")
+    .replace(/[^a-z0-9.]+/g, " ").trim();
+}
+
+function mapsLink(site, primary = false) {
+  const link = element("a", primary ? "Open in Google Maps ↗" : "Maps ↗", primary ? "maps-main" : "maps-small");
+  link.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(site.lat + "," + site.lon);
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.setAttribute("aria-label", "Open " + site.name + " in Google Maps (new tab)");
+  return link;
+}
+
+function labelFor(site) {
+  return site.name + ", " + site.region + " (" + site.lat + ", " + site.lon + ")";
+}
+
+function openSite(site) {
+  const profile = site.profile || {};
+  const context = regions[site.context || site.region];
+  const title = element("h2", site.name);
+  title.id = "site-title";
+  const location = element("p", site.region + " · " + site.kind, "site-location");
+  const metrics = element("dl", "", "detail-metrics");
+  const readings = [["Latitude, longitude", site.lat + ", " + site.lon]];
+  if (site.temperature) readings.push(["Reported temperature", site.temperature + " °C"]);
+  for (const [label, value] of readings) {
+    const item = element("div");
+    item.append(element("dt", label), element("dd", value));
+    metrics.append(item);
+  }
+  const content = [title, location, metrics];
+  for (const [heading, text] of [
+    ["About this site", profile.about],
+    ["Geological origin", profile.origin],
+    ["Significance", profile.significance],
+    [context?.title, context?.text],
+    ["Source discrepancy", site.note]
+  ]) {
+    if (!text) continue;
+    const section = element("section", "", "detail-section");
+    section.append(element("h3", heading), element("p", text));
+    content.push(section);
+  }
+  const citations = [];
+  if (profile.pages) citations.push("Site notes on PDF pp. " + profile.pages);
+  if (site.indexPage) citations.push("Locality index on PDF p. " + site.indexPage);
+  if (context) citations.push("Regional setting on PDF pp. " + context.pages);
+  const source = element("p", "Coordinates from workbook row " + site.row + ". " +
+    (citations.length ? citations.join(". ") + " in GSI’s Geothermal Atlas of India (2022)." : ""), "source-note");
+  get("site-content").replaceChildren(...content, source, mapsLink(site, true));
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
+  if (locationHash() !== site.id) history.replaceState(null, "", "#site=" + site.id);
+}
+
+function locationHash() {
+  return window.location.hash.startsWith("#site=") ? window.location.hash.slice(6) : "";
+}
+
+function openFromHash() {
+  const site = sites.find(entry => entry.id === locationHash());
+  if (site) openSite(site);
+}
+
+function renderList() {
+  const results = get("results");
+  const totalPages = Math.ceil(filtered.length / pageSize);
+  get("result-count").textContent = filtered.length + (filtered.length === 1 ? " match" : " matches");
+  get("pagination").hidden = totalPages <= 1;
+  get("previous").disabled = page <= 1;
+  get("next").disabled = page >= totalPages;
+  get("page-count").textContent = "Page " + page + " of " + totalPages;
+  if (!filtered.length) {
+    results.replaceChildren(element("p", "No sites match. Try another name or clear the filters.", "empty"));
+    return;
+  }
+  const rows = filtered.slice((page - 1) * pageSize, page * pageSize).map(site => {
+    const row = element("article", "", "site-row");
+    const button = element("button", "", "site-open");
+    button.type = "button";
+    button.setAttribute("aria-label", "View " + labelFor(site));
+    const facts = [site.region, site.temperature ? site.temperature + " °C" : site.kind];
+    if (site.disambiguate) facts.push(site.lat + ", " + site.lon);
+    if (site.note) facts.push("Source discrepancy");
+    button.append(element("strong", site.name), element("span", facts.join(" · ")));
+    button.addEventListener("click", () => openSite(site));
+    row.append(button, mapsLink(site));
+    return row;
+  });
+  results.replaceChildren(...rows);
+}
+
+function fitMap() {
+  if (!map || !filtered.length) return;
+  const bounds = L.latLngBounds(filtered.map(site => [Number(site.lat), Number(site.lon)]));
+  map.fitBounds(bounds, { padding: [25, 25], maxZoom: 13 });
+}
+
+function renderMarkers() {
+  get("fit-map").disabled = !filtered.length || !map;
+  if (!map) return;
+  markers.clearLayers();
+  const locations = new Map();
+  for (const site of filtered) {
+    const coordinate = site.lat + "," + site.lon;
+    if (!locations.has(coordinate)) locations.set(coordinate, []);
+    locations.get(coordinate).push(site);
+  }
+  for (const group of locations.values()) {
+    const first = group[0];
+    const count = group.length;
+    const size = count > 1 ? 21 : first.feature ? 17 : 12;
+    const marker = L.marker([Number(first.lat), Number(first.lon)], {
+      icon: L.divIcon({
+        className: "site-pin" + (first.feature ? " featured" : ""),
+        iconSize: [size, size],
+        html: count > 1 ? String(count) : ""
+      }),
+      title: count > 1 ? count + " sites at these coordinates" : labelFor(first),
+      zIndexOffset: count > 1 || first.feature ? 300 : 0
+    });
+    if (count === 1) {
+      marker.bindTooltip(element("span", first.name), { className: "site-tip", direction: "top" });
+      marker.on("click", () => openSite(first));
+    } else {
+      const box = element("div", "", "map-popup");
+      const list = element("ul");
+      for (const site of group) {
+        const item = element("li");
+        const button = element("button", site.name);
+        button.type = "button";
+        button.addEventListener("click", () => openSite(site));
+        item.append(button);
+        list.append(item);
+      }
+      box.append(element("strong", count + " sites at this pin"), list);
+      marker.bindPopup(box);
+    }
+    markers.addLayer(marker);
+  }
+}
+
+function searchSites() {
+  const query = normalize(get("search").value);
+  const terms = query ? query.split(/\s+/) : [];
+  const region = get("region").value;
+  const kind = get("kind").value;
+  get("clear").hidden = !(query || region || kind);
+  filtered = sites.filter(site => (!region || site.region === region) && (!kind || site.kind === kind) &&
+    terms.every(term => site.search.includes(term)));
+  if (query) {
+    const rank = site => site.names.includes(query) ? 0 : site.names.some(name => name.startsWith(query)) ? 1 : 2;
+    filtered.sort((a, b) => rank(a) - rank(b) || alphabet.compare(a.name, b.name));
+  }
+  page = 1;
+  renderList();
+  renderMarkers();
+  if (map && filtered.length) fitMap();
+}
+
+function fillSelect(id, field) {
+  const values = [...new Set(sites.map(site => site[field]))].sort(alphabet.compare);
+  get(id).append(...values.map(value => new Option(value, value)));
+  return values.length;
+}
+
+function initMap() {
+  if (!window.L) {
+    get("map").hidden = true;
+    get("map-message").textContent = "The interactive map is unavailable. Google Maps links are available for each site.";
+    return;
+  }
+  map = L.map("map", { scrollWheelZoom: false, minZoom: 2, maxZoom: 19, worldCopyJump: true }).setView([23, 80], 4);
+  const tiles = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
+    maxZoom: 19
+  }).addTo(map);
+  const instruction = get("map-message").textContent;
+  tiles.on("tileerror", () => {
+    get("map-message").textContent = "Some map tiles are unavailable. Site markers and Google Maps links remain usable.";
+  });
+  tiles.on("loading", () => { get("map-message").textContent = instruction; });
+  markers = L.layerGroup().addTo(map);
+}
+
+async function initialize() {
+  try {
+    const response = await fetch("sites.json");
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    ({ sites, regions } = await response.json());
+    sites.forEach(site => {
+      site.names = [site.name, ...(site.aliases || [])].map(normalize);
+      site.search = normalize([site.name, site.region, site.kind, ...(site.aliases || []), site.lat, site.lon].join(" "));
+    });
+    sites.sort((a, b) => (a.feature || Infinity) - (b.feature || Infinity) || alphabet.compare(a.name, b.name));
+    const count = fillSelect("region", "region");
+    fillSelect("kind", "kind");
+    get("inventory").textContent = sites.length + " sites across " + count + " regions";
+    let searchTimer;
+    const update = () => {
+      window.clearTimeout(searchTimer);
+      searchSites();
+    };
+    get("search").addEventListener("input", () => {
+      window.clearTimeout(searchTimer);
+      searchTimer = window.setTimeout(update, 100);
+    });
+    get("region").addEventListener("change", update);
+    get("kind").addEventListener("change", update);
+    get("clear").addEventListener("click", () => {
+      for (const id of ["search", "region", "kind"]) get(id).value = "";
+      update();
+      get("search").focus();
+    });
+    get("previous").addEventListener("click", () => { page -= 1; renderList(); });
+    get("next").addEventListener("click", () => { page += 1; renderList(); });
+    get("fit-map").addEventListener("click", fitMap);
+    get("close-site").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("close", () => {
+      if (locationHash()) history.replaceState(null, "", window.location.pathname + window.location.search);
+    });
+    window.addEventListener("hashchange", openFromHash);
+    initMap();
+    update();
+    openFromHash();
+  } catch (error) {
+    get("load-error").hidden = false;
+    console.error(error);
+  }
+}
+
+initialize();

@@ -1,0 +1,5036 @@
+{
+  "regions": {
+    "Jammu Kashmir & Ladakh": {
+      "title": "Northwest Himalayan geology",
+      "text": "The atlas groups the springs by the Chenab, Indus and Shyok–Nubra valleys. Many outlets follow major structures created during the collision of the Indian and Eurasian plates.",
+      "pages": "31–33"
+    },
+    "Himachal Pradesh": {
+      "title": "Himachal Himalayan geology",
+      "text": "The Beas, Parbati, Spiti and Satluj valleys contain distinct geothermal fields. The atlas relates many of their outlets to fractures or faults that let heated groundwater rise.",
+      "pages": "52, 57, 62, 66–67"
+    },
+    "Beas": {
+      "title": "Beas Valley geothermal field",
+      "text": "The atlas describes geothermal outlets on both sides of the Beas. Joints and fractures allow precipitation to infiltrate. A fault running from Bashist toward Katrain appears to guide thermal discharge in the northern part of the valley.",
+      "pages": "52, 67–68"
+    },
+    "Parbati": {
+      "title": "Parbati Valley geothermal field",
+      "text": "The atlas traces geothermal activity for roughly 40 km between Jan and Khirganga. Its model for Manikaran describes precipitation descending through fractured rock and heated water rising along a thrust and joints.",
+      "pages": "52, 57, 62"
+    },
+    "Satluj": {
+      "title": "Spiti and Satluj valley geothermal fields",
+      "text": "The atlas groups springs at Chuza and Sumdo in the Spiti Valley and describes multiple spring clusters along the Satluj. Tapri had the highest temperature reported in the chapter for the two valleys.",
+      "pages": "66"
+    },
+    "Uttarakhand": {
+      "title": "Uttarakhand Himalayan geology",
+      "text": "Most of the state’s springs are catalogued along tributary valleys of the Ganga and Kali river systems. The atlas associates Himalayan thermal springs with faulted and fractured rock and notes several springs outside those valley groups.",
+      "pages": "28, 70–71"
+    },
+    "Sikkim": {
+      "title": "Sikkim Himalayan geology",
+      "text": "In the north, lineaments guide discharge through banded gneiss. In the south and west, some springs emerge along the Rangit River in fractured phyllite, schist or quartzite. Stable isotopes in the atlas indicate recharge from precipitation.",
+      "pages": "83–85"
+    },
+    "Assam": {
+      "title": "Assam geothermal setting",
+      "text": "The atlas describes fault-controlled thermal discharge in the hills of Assam. Garampani, Nambar and Lumding are listed among the regional occurrences.",
+      "pages": "28, 86, 98"
+    },
+    "Meghalaya": {
+      "title": "Shillong Plateau geothermal setting",
+      "text": "The atlas describes warm-water discharge around the Shillong Plateau, including Jakrem in the Khasi Hills and Mendipathar at the northern edge of the plateau. It also tabulates Gelipong and Pungjan in its northeastern survey.",
+      "pages": "86, 98–99"
+    },
+    "Arunachal Pradesh": {
+      "title": "Eastern Himalayan geology",
+      "text": "Spring clusters in Subansiri and Kamala valleys follow zones of intense shearing and faulting. The Tawang and Kameng valleys include gneisses of the Sela Group with several thermal outlets.",
+      "pages": "88–89"
+    },
+    "Haryana": {
+      "title": "Haryana geothermal setting",
+      "text": "The atlas identifies Sohna, Kadma and Un as low-temperature geothermal resources. Kadma and Un lie along northeast–southwest ridges in terrain with Delhi Supergroup rocks and younger alluvium.",
+      "pages": "100–102"
+    },
+    "Rajasthan": {
+      "title": "Rajasthan geothermal setting",
+      "text": "The inventory includes thermal wells and springs near structural ridges and mineral belts. The Lalsot–Toda Bhim–Mandawar belt lies near the Abu–Bharatpur lineament and Great Boundary Fault.",
+      "pages": "105–107"
+    },
+    "Gujarat": {
+      "title": "Gujarat geothermal setting",
+      "text": "The atlas associates springs and wells with Deccan volcanic rocks, the Aravalli succession and major lineaments. Drilling in the Cambay Basin revealed heated groundwater, including pressurised hot water and steam in some exploration wells.",
+      "pages": "108–112"
+    },
+    "Maharashtra": {
+      "title": "Maharashtra geothermal setting",
+      "text": "Thermal outlets occur in several geological settings, including Deccan volcanic rocks and the Gondwana and Pakhal successions. The atlas identifies the West Coast belt and the Satpura–Tapi sector among its major groupings.",
+      "pages": "113–117, 141–154"
+    },
+    "West Coast": {
+      "title": "West Coast geothermal province",
+      "text": "The atlas follows a coastal spring belt for about 300 km from Palghar to Ratnagiri. Much of the belt is made up of Deccan basalt cut by dykes, faults and fractures.",
+      "pages": "117–120"
+    },
+    "Satpura–Tapi": {
+      "title": "Satpura–Tapi geothermal setting",
+      "text": "The atlas groups these localities with the Satpura–Tapi sector of the Son–Narmada–Tapi lineament. Geothermal surveys found warm-water discharge in a structurally disturbed part of the Deccan volcanic terrain.",
+      "pages": "29, 141–154"
+    },
+    "Madhya Pradesh": {
+      "title": "Central Indian geothermal geology",
+      "text": "The atlas assigns thermal sites to three sectors of the Son–Narmada–Tapi lineament. The inventory includes springs as well as artesian coal-exploration boreholes in the Sohagpur coalfield.",
+      "pages": "29, 157–159"
+    },
+    "Chhattisgarh": {
+      "title": "Son Valley geothermal geology",
+      "text": "Tatapani and Jhor lie along the Son–Narmada–Tapi lineament. The geothermal area includes Chhotanagpur gneisses and Gondwana rocks, with outlets following structural weaknesses.",
+      "pages": "29, 163–164"
+    },
+    "Bihar": {
+      "title": "Damodar Valley geothermal geology",
+      "text": "The atlas groups the springs into Rajgir and Munger occurrences. Many are associated with faults in quartzite and phyllite. Some sites include bathing tanks or geothermal water reached by shallow wells.",
+      "pages": "180–183"
+    },
+    "Jharkhand": {
+      "title": "Jharkhand geothermal geology",
+      "text": "Many sites belong to the Damodar Valley sector. Outlets emerge through disturbed gneiss and schist, sedimentary rocks or Rajmahal basalt, often along east–west faults and fractures.",
+      "pages": "185–187"
+    },
+    "West Bengal": {
+      "title": "Damodar Valley geothermal geology",
+      "text": "Bakreshwar and Paniphala represent two different surface expressions in the atlas: a natural group of springs and an artesian borehole discharging warm water from Gondwana strata.",
+      "pages": "195–199"
+    },
+    "Odisha": {
+      "title": "Mahanadi geothermal geology",
+      "text": "In the atlas’s Mahanadi province, heated water rises along faults and fissures. The eight listed sites span Eastern Ghats rocks, the Iron Ore Supergroup and sedimentary rocks in western Odisha.",
+      "pages": "200–202"
+    },
+    "Telangana": {
+      "title": "Godavari Valley geothermal geology",
+      "text": "The atlas links these occurrences to the Godavari graben, a fault-bounded trough that contains Gondwana sedimentary rocks. Some former springs were reported dry, while drilling at Pagaderu encountered thermal water at depth.",
+      "pages": "209–212"
+    },
+    "Karnataka": {
+      "title": "Dakshina Kannada geothermal geology",
+      "text": "Irde and Bandaru lie between the Arabian Sea and the Western Ghats, in terrain underlain by the ancient Peninsular Gneissic Complex.",
+      "pages": "230–231"
+    },
+    "Kerala": {
+      "title": "Kerala coastal mineral springs",
+      "text": "GSI catalogues two coastal mineral spring localities, near Varkala and Kurakkod. The local geology includes laterite and a sedimentary sequence of sand, clay and lignite.",
+      "pages": "232"
+    },
+    "Tamil Nadu": {
+      "title": "Pudukkottai coastal geothermal geology",
+      "text": "The atlas describes warm water in coastal borewells. Their alignment follows deep crustal faults in a zone affected by the breakup of Gondwana, below sandstone, claystone and younger alluvium.",
+      "pages": "233–235"
+    },
+    "Andaman Nicobar Islands": {
+      "title": "Andaman mud-volcano geology",
+      "text": "The atlas links the island mud volcanoes to compressional tectonics. Deep faults provide pathways for pressurised sediment, water and gas to rise through the sedimentary succession.",
+      "pages": "237–242"
+    }
+  },
+  "sites": [
+    {
+      "id": "puga-2",
+      "row": 2,
+      "name": "Puga",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.22731",
+      "lon": "78.34781",
+      "feature": 1,
+      "indexPage": 254,
+      "temperature": "84",
+      "profile": {
+        "pages": "34–36",
+        "about": "Puga Valley has hot springs and extensive mineral deposits left by geothermal activity. The atlas records up to 84 °C at the hottest springs and up to 300 litres per minute from one spring.",
+        "origin": "The Puga and Zildat faults help define the geothermal field in the Indus Suture Zone. Isotope evidence points to a deeply circulating water component.",
+        "significance": "Geothermal heat was tested for mushroom cultivation, poultry farming and space heating. The field also supported experimental mineral recovery and was studied for electricity generation."
+      }
+    },
+    {
+      "id": "chumathang-3",
+      "row": 3,
+      "name": "Chumathang",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.36097",
+      "lon": "78.32083",
+      "feature": 8,
+      "indexPage": 254,
+      "temperature": "30–87",
+      "profile": {
+        "pages": "34, 43–44",
+        "about": "On the right bank of the Indus, GSI recorded 73 spring outlets, travertine terraces and fumaroles. The spring outlets together discharged about 200 litres per minute.",
+        "origin": "Discharge follows structures near a faulted contact between Chumathang granite and Indus Group sediments. Elevated travertine records earlier activity.",
+        "significance": "A GSI and a local research laboratory demonstrated geothermal greenhouse cultivation."
+      }
+    },
+    {
+      "id": "gaik-4",
+      "row": 4,
+      "name": "Gaik",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.55969",
+      "lon": "78.14025",
+      "indexPage": 254,
+      "temperature": "61",
+      "profile": {
+        "pages": "33, 50",
+        "about": "The atlas photographed the 61 °C Gaik spring during monitoring in Ladakh."
+      }
+    },
+    {
+      "id": "nubra-panamik-5",
+      "row": 5,
+      "name": "Nubra (Panamik)",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "34.78044",
+      "lon": "77.54292",
+      "aliases": [
+        "Panamik",
+        "Nubra Valley"
+      ],
+      "indexPage": 254,
+      "temperature": "75",
+      "profile": {
+        "pages": "31, 33, 254",
+        "about": "Panamik is a thermal spring locality in the Nubra Valley.",
+        "origin": "The Shyok–Nubra thrust zone contains intensely sheared rock. The atlas places the valley’s thermal springs within this structural setting."
+      }
+    },
+    {
+      "id": "pinchimik-6",
+      "row": 6,
+      "name": "Pinchimik",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "34.65964",
+      "lon": "77.59047",
+      "indexPage": 254,
+      "temperature": "12–30",
+      "profile": {
+        "pages": "31, 33",
+        "about": "Pinchimik is among the atlas’s thermal localities in the Shyok–Nubra Valley."
+      }
+    },
+    {
+      "id": "nubra-changlung-7",
+      "row": 7,
+      "name": "Nubra (Changlung)",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "34.93736",
+      "lon": "77.47442",
+      "aliases": [
+        "Changlung",
+        "Nubra Valley"
+      ],
+      "indexPage": 254,
+      "temperature": "75",
+      "profile": {
+        "pages": "31, 33, 254",
+        "about": "Changlung is a distinct Nubra locality in the inventory, with a reported temperature of 75 °C.",
+        "origin": "The nearby Shyok–Nubra thrust zone is marked by strongly sheared and crushed rock."
+      }
+    },
+    {
+      "id": "kurah-8",
+      "row": 8,
+      "name": "Kurah",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.24167",
+      "lon": "74.40833",
+      "indexPage": 254,
+      "temperature": "53"
+    },
+    {
+      "id": "tattapani-9",
+      "row": 9,
+      "name": "Tattapani",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.24306",
+      "lon": "74.41667",
+      "indexPage": 254,
+      "temperature": "45",
+      "profile": {
+        "pages": "31–33, 254",
+        "about": "This Tattapani is the Jammu and Kashmir locality in the Chenab Valley group."
+      }
+    },
+    {
+      "id": "mahogala-10",
+      "row": 10,
+      "name": "Mahogala",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.20833",
+      "lon": "74.49444",
+      "indexPage": 254,
+      "temperature": "42"
+    },
+    {
+      "id": "chinkah-11",
+      "row": 11,
+      "name": "Chinkah",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.18333",
+      "lon": "74.8",
+      "indexPage": 254,
+      "temperature": "51"
+    },
+    {
+      "id": "gul-12",
+      "row": 12,
+      "name": "Gul",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.27222",
+      "lon": "75.0625",
+      "indexPage": 254,
+      "temperature": "40"
+    },
+    {
+      "id": "sidhu-13",
+      "row": 13,
+      "name": "Sidhu",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.28333",
+      "lon": "75.12222",
+      "indexPage": 254,
+      "temperature": "65"
+    },
+    {
+      "id": "yurdu-14",
+      "row": 14,
+      "name": "Yurdu",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.71944",
+      "lon": "75.74167",
+      "indexPage": 254,
+      "temperature": "46"
+    },
+    {
+      "id": "sweed-15",
+      "row": 15,
+      "name": "Sweed",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.48611",
+      "lon": "75.83333",
+      "indexPage": 254,
+      "temperature": "28"
+    },
+    {
+      "id": "atholi-16",
+      "row": 16,
+      "name": "Atholi",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.26389",
+      "lon": "76.16389",
+      "indexPage": 254,
+      "temperature": "55"
+    },
+    {
+      "id": "tatwani-17",
+      "row": 17,
+      "name": "Tatwani",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.50833",
+      "lon": "75.875",
+      "indexPage": 254,
+      "temperature": "40"
+    },
+    {
+      "id": "kiar-18",
+      "row": 18,
+      "name": "Kiar",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.575",
+      "lon": "75.84583",
+      "indexPage": 254,
+      "temperature": "56"
+    },
+    {
+      "id": "galhar-19",
+      "row": 19,
+      "name": "Galhar",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.34444",
+      "lon": "76.93889",
+      "indexPage": 254,
+      "temperature": "60"
+    },
+    {
+      "id": "padyarna-20",
+      "row": 20,
+      "name": "Padyarna",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "32.84722",
+      "lon": "75.90556",
+      "indexPage": 254
+    },
+    {
+      "id": "loharna-21",
+      "row": 21,
+      "name": "Loharna",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "33.34722",
+      "lon": "75.43056",
+      "indexPage": 254
+    },
+    {
+      "id": "demchok-22",
+      "row": 22,
+      "name": "Demchok",
+      "region": "Jammu Kashmir & Ladakh",
+      "kind": "Thermal spring",
+      "lat": "32.68174",
+      "lon": "79.43399",
+      "indexPage": 254,
+      "temperature": "76",
+      "profile": {
+        "pages": "48–50",
+        "about": "Several springs occur near Demchok Lungpa Nala. GSI began monitoring and assessing the field in 2022.",
+        "origin": "The field lies near the Indus–Tsangpo suture in terrain underlain by rocks of the Ladakh Granitoid Complex.",
+        "significance": "The atlas notes that the springs are locally important during the region’s very cold winters."
+      }
+    },
+    {
+      "id": "bashist-23",
+      "row": 23,
+      "name": "Bashist",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.26667",
+      "lon": "77.18333",
+      "context": "Beas",
+      "aliases": [
+        "Vashisht",
+        "Vashist",
+        "Bashisht",
+        "Vashisth"
+      ],
+      "feature": 9,
+      "indexPage": 254,
+      "temperature": "59",
+      "profile": {
+        "pages": "67",
+        "about": "Bashist, also spelled Vashisht, is one of the main thermal springs in the Beas Valley. The field chapter cites a temperature of 59 °C.",
+        "origin": "A fault extending from Bashist toward Katrain appears to guide thermal water in the northern Beas Valley."
+      }
+    },
+    {
+      "id": "mujuri-bihar-24",
+      "row": 24,
+      "name": "Mujuri Bihar",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.20694",
+      "lon": "77.2",
+      "context": "Beas",
+      "indexPage": 254,
+      "temperature": "25–41"
+    },
+    {
+      "id": "rampur-25",
+      "row": 25,
+      "name": "Rampur",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.16111",
+      "lon": "77.17083",
+      "context": "Beas",
+      "indexPage": 254,
+      "temperature": "38–40"
+    },
+    {
+      "id": "kalath-26",
+      "row": 26,
+      "name": "Kalath",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.19167",
+      "lon": "77.18333",
+      "context": "Beas",
+      "indexPage": 254,
+      "temperature": "47",
+      "profile": {
+        "pages": "67",
+        "about": "The atlas identifies Kalath as one of the principal Beas Valley thermal springs and cites a temperature of 47 °C."
+      }
+    },
+    {
+      "id": "raisonbagh-27",
+      "row": 27,
+      "name": "Raisonbagh",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.05833",
+      "lon": "77.11667",
+      "context": "Beas",
+      "indexPage": 254,
+      "temperature": "25.5–41"
+    },
+    {
+      "id": "bhuntar-28",
+      "row": 28,
+      "name": "Bhuntar",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.88611",
+      "lon": "77.14528",
+      "context": "Beas",
+      "indexPage": 254,
+      "temperature": "21"
+    },
+    {
+      "id": "akhrara-kulu-29",
+      "row": 29,
+      "name": "Akhrara (Kulu)",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.96667",
+      "lon": "77.11667",
+      "context": "Beas",
+      "indexPage": 254,
+      "temperature": "27"
+    },
+    {
+      "id": "sungani-30",
+      "row": 30,
+      "name": "Sungani",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.70278",
+      "lon": "76.07361",
+      "context": "Beas",
+      "indexPage": 254,
+      "temperature": "20–34"
+    },
+    {
+      "id": "tatwani-gajkhad-31",
+      "row": 31,
+      "name": "Tatwani Gajkhad",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.13194",
+      "lon": "76.18056",
+      "context": "Beas",
+      "indexPage": 254,
+      "temperature": "24–40"
+    },
+    {
+      "id": "ranshila-kulu-32",
+      "row": 32,
+      "name": "Ranshila (Kulu)",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.96667",
+      "lon": "77.11667",
+      "context": "Beas",
+      "indexPage": 254,
+      "temperature": "35"
+    },
+    {
+      "id": "shamsi-33",
+      "row": 33,
+      "name": "Shamsi",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.89444",
+      "lon": "77.15",
+      "context": "Beas",
+      "indexPage": 255,
+      "temperature": "27–29"
+    },
+    {
+      "id": "takoli-nagwain-34",
+      "row": 34,
+      "name": "Takoli-Nagwain",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.79583",
+      "lon": "77.19167",
+      "context": "Beas",
+      "indexPage": 255,
+      "temperature": "20–31"
+    },
+    {
+      "id": "balisujan-bridge-point-35",
+      "row": 35,
+      "name": "Balisujan Bridge point",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.04167",
+      "lon": "77.15556",
+      "context": "Beas",
+      "indexPage": 255,
+      "temperature": "20–24"
+    },
+    {
+      "id": "kharal-bihai-36",
+      "row": 36,
+      "name": "Kharal Bihai",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.19167",
+      "lon": "77.19444",
+      "context": "Beas",
+      "indexPage": 255,
+      "temperature": "23–33"
+    },
+    {
+      "id": "baran-37",
+      "row": 37,
+      "name": "Baran",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.175",
+      "lon": "77.175",
+      "context": "Beas",
+      "indexPage": 255,
+      "temperature": "22–25",
+      "profile": {
+        "pages": "67",
+        "about": "Baran is one of the Beas Valley geothermal localities listed in the atlas’s field survey."
+      }
+    },
+    {
+      "id": "jarar-38",
+      "row": 38,
+      "name": "Jarar",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.86694",
+      "lon": "77.16222",
+      "context": "Beas",
+      "indexPage": 255,
+      "temperature": "24–29"
+    },
+    {
+      "id": "bajaura-39",
+      "row": 39,
+      "name": "Bajaura",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.95",
+      "lon": "77.20833",
+      "context": "Beas",
+      "indexPage": 255,
+      "temperature": "22"
+    },
+    {
+      "id": "jia-40",
+      "row": 40,
+      "name": "Jia",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.9",
+      "lon": "77.15",
+      "context": "Beas",
+      "indexPage": 255,
+      "temperature": "22"
+    },
+    {
+      "id": "chuza-41",
+      "row": 41,
+      "name": "Chuza",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.0675",
+      "lon": "78.62639",
+      "context": "Satluj",
+      "indexPage": 255,
+      "temperature": "52–61"
+    },
+    {
+      "id": "sumndo-42",
+      "row": 42,
+      "name": "Sumndo",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.05111",
+      "lon": "78.60611",
+      "context": "Satluj",
+      "aliases": [
+        "Sumdo"
+      ],
+      "indexPage": 255,
+      "temperature": "23"
+    },
+    {
+      "id": "tattapani-43",
+      "row": 43,
+      "name": "Tattapani",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.24778",
+      "lon": "77.09056",
+      "context": "Satluj",
+      "aliases": [
+        "Tattapani",
+        "Tatapani",
+        "Tattapani Shimla"
+      ],
+      "indexPage": 255,
+      "temperature": "25–61",
+      "profile": {
+        "pages": "66",
+        "about": "The atlas lists this Tattapani in the Satluj Valley geothermal inventory in Himachal Pradesh."
+      }
+    },
+    {
+      "id": "jhakri-44",
+      "row": 44,
+      "name": "Jhakri",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.49528",
+      "lon": "77.69333",
+      "context": "Satluj",
+      "indexPage": 255,
+      "temperature": "34"
+    },
+    {
+      "id": "jeori-45",
+      "row": 45,
+      "name": "Jeori",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "30.52472",
+      "lon": "77.77417",
+      "context": "Satluj",
+      "indexPage": 255,
+      "temperature": "24–60"
+    },
+    {
+      "id": "napta-46",
+      "row": 46,
+      "name": "Napta",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.5675",
+      "lon": "77.96917",
+      "context": "Satluj",
+      "indexPage": 255,
+      "temperature": "50–57"
+    },
+    {
+      "id": "baru-47",
+      "row": 47,
+      "name": "Baru",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.53889",
+      "lon": "78.00556",
+      "context": "Satluj",
+      "indexPage": 255,
+      "temperature": "22–40"
+    },
+    {
+      "id": "tapri-48",
+      "row": 48,
+      "name": "Tapri",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.5175",
+      "lon": "78.10583",
+      "context": "Satluj",
+      "indexPage": 255,
+      "temperature": "73",
+      "profile": {
+        "pages": "66",
+        "about": "The chapter on the Spiti and Satluj valleys identifies Tapri as the hottest spring surveyed in that group, at 73 °C."
+      }
+    },
+    {
+      "id": "karchham-49",
+      "row": 49,
+      "name": "Karchham",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.5",
+      "lon": "78.18056",
+      "context": "Satluj",
+      "indexPage": 255,
+      "temperature": "44"
+    },
+    {
+      "id": "thopan-50",
+      "row": 50,
+      "name": "Thopan",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.60333",
+      "lon": "78.32361",
+      "context": "Satluj",
+      "indexPage": 255,
+      "temperature": "48–50"
+    },
+    {
+      "id": "baren-dogri-51",
+      "row": 51,
+      "name": "Baren Dogri",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.60333",
+      "lon": "78.32361",
+      "context": "Satluj",
+      "indexPage": 255,
+      "temperature": "22–41"
+    },
+    {
+      "id": "sikba-52",
+      "row": 52,
+      "name": "Sikba",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.58194",
+      "lon": "78.37694",
+      "context": "Satluj",
+      "indexPage": 255,
+      "temperature": "40–50"
+    },
+    {
+      "id": "songhthog-53",
+      "row": 53,
+      "name": "Songhthog",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.5075",
+      "lon": "78.23889",
+      "context": "Satluj",
+      "indexPage": 255,
+      "temperature": "27"
+    },
+    {
+      "id": "balargah-54",
+      "row": 54,
+      "name": "Balargah",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.0375",
+      "lon": "77.35833",
+      "context": "Parbati",
+      "indexPage": 255,
+      "temperature": "46"
+    },
+    {
+      "id": "jan-55",
+      "row": 55,
+      "name": "Jan",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.98333",
+      "lon": "77.2",
+      "context": "Parbati",
+      "indexPage": 255,
+      "temperature": "34"
+    },
+    {
+      "id": "kasol-56",
+      "row": 56,
+      "name": "Kasol",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.0125",
+      "lon": "77.325",
+      "context": "Parbati",
+      "indexPage": 255,
+      "temperature": "70–76",
+      "profile": {
+        "pages": "63–65",
+        "about": "Kasol has thermal and cool outlets near the Parbati River. The chapter reports thermal outlets from 70 to 76 °C.",
+        "origin": "The atlas interprets the water as mainly derived from precipitation, based on its isotope composition.",
+        "significance": "Exploratory drilling measured 81.1 °C at 282 m depth."
+      }
+    },
+    {
+      "id": "khirganga-57",
+      "row": 57,
+      "name": "Khirganga",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.98333",
+      "lon": "77.50833",
+      "context": "Parbati",
+      "aliases": [
+        "Kheerganga",
+        "Khir Ganga",
+        "Kheer Ganga"
+      ],
+      "indexPage": 255,
+      "temperature": "48–49",
+      "profile": {
+        "pages": "52",
+        "about": "Khirganga marks the eastern end of the Parbati Valley geothermal belt mapped by the atlas."
+      }
+    },
+    {
+      "id": "manikaran-58",
+      "row": 58,
+      "name": "Manikaran",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.03333",
+      "lon": "77.35",
+      "context": "Parbati",
+      "aliases": [
+        "Manikarn",
+        "Manikaran Sahib",
+        "Parvati Valley"
+      ],
+      "feature": 2,
+      "indexPage": 255,
+      "temperature": "28–96",
+      "profile": {
+        "pages": "52, 57, 62",
+        "about": "GSI describes 35 thermal outlets on the two banks of the Parbati River. The hottest in the field chapter reached 96 °C on the right bank.",
+        "origin": "The atlas model proposes that precipitation descends in the Brahma Ganga catchment, warms at depth, and rises through thrust-related fractures in quartzite.",
+        "significance": "A 5 kW binary-cycle pilot power plant was established here in 1992 and subsequently damaged by a landslide."
+      }
+    },
+    {
+      "id": "pulga-59",
+      "row": 59,
+      "name": "Pulga",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "31.975",
+      "lon": "77.4375",
+      "context": "Parbati",
+      "indexPage": 255,
+      "temperature": "44"
+    },
+    {
+      "id": "choj-60",
+      "row": 60,
+      "name": "Choj",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.025",
+      "lon": "77.33333",
+      "context": "Parbati",
+      "indexPage": 255,
+      "temperature": "23"
+    },
+    {
+      "id": "katrain-61",
+      "row": 61,
+      "name": "Katrain",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.10556",
+      "lon": "77.13889",
+      "context": "Beas",
+      "indexPage": 255
+    },
+    {
+      "id": "tatwani-baijnath-62",
+      "row": 62,
+      "name": "Tatwani Baijnath",
+      "region": "Himachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "32.11944",
+      "lon": "76.71944",
+      "indexPage": 255
+    },
+    {
+      "id": "sidri-63",
+      "row": 63,
+      "name": "Sidri",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "31.08389",
+      "lon": "78.16667",
+      "indexPage": 255,
+      "temperature": "32"
+    },
+    {
+      "id": "jamunotri-64",
+      "row": 64,
+      "name": "Jamunotri",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.99989",
+      "lon": "78.46247",
+      "aliases": [
+        "Yamunotri"
+      ],
+      "indexPage": 255,
+      "temperature": "60–90",
+      "profile": {
+        "pages": "70–72",
+        "about": "The atlas lists Yamunotri in the Yamuna Valley cluster of Uttarakhand’s Ganga basin."
+      }
+    },
+    {
+      "id": "jankichatti-65",
+      "row": 65,
+      "name": "Jankichatti",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.97778",
+      "lon": "78.43972",
+      "aliases": [
+        "Janki Chatti"
+      ],
+      "indexPage": 255,
+      "temperature": "29",
+      "profile": {
+        "pages": "70–72",
+        "about": "Jankichatti is listed among the thermal sites in the Yamuna Valley."
+      }
+    },
+    {
+      "id": "banas-66",
+      "row": 66,
+      "name": "Banas",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.95706",
+      "lon": "78.41347",
+      "indexPage": 255,
+      "temperature": "70–73"
+    },
+    {
+      "id": "wazri-67",
+      "row": 67,
+      "name": "Wazri",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.90453",
+      "lon": "78.33211",
+      "indexPage": 255,
+      "temperature": "52–54"
+    },
+    {
+      "id": "kotimanep-68",
+      "row": 68,
+      "name": "Kotimanep",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.88794",
+      "lon": "78.24058",
+      "indexPage": 256,
+      "temperature": "34–36"
+    },
+    {
+      "id": "chaudaduni-69",
+      "row": 69,
+      "name": "Chaudaduni",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.91722",
+      "lon": "78.56",
+      "indexPage": 256,
+      "temperature": "52"
+    },
+    {
+      "id": "agora-70",
+      "row": 70,
+      "name": "Agora",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.84444",
+      "lon": "78.48194",
+      "indexPage": 256,
+      "temperature": "24"
+    },
+    {
+      "id": "joti-71",
+      "row": 71,
+      "name": "Joti",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.93333",
+      "lon": "78.68333",
+      "indexPage": 256,
+      "temperature": "65"
+    },
+    {
+      "id": "ganganani-72",
+      "row": 72,
+      "name": "Ganganani",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.90278",
+      "lon": "78.68056",
+      "aliases": [
+        "Gangnani",
+        "Gangnani Uttarkashi"
+      ],
+      "indexPage": 256,
+      "temperature": "61–62",
+      "profile": {
+        "pages": "28, 70–72",
+        "about": "The atlas highlights Ganganani, also rendered Gangnani, among the thermal occurrences of the northwest Himalaya. It is grouped with the Bhagirathi Valley sites."
+      }
+    },
+    {
+      "id": "jhaya-73",
+      "row": 73,
+      "name": "Jhaya",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.88478",
+      "lon": "78.66944",
+      "indexPage": 256,
+      "temperature": "50–52"
+    },
+    {
+      "id": "bhukki-74",
+      "row": 74,
+      "name": "Bhukki",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.86297",
+      "lon": "78.65186",
+      "indexPage": 256,
+      "temperature": "44–54"
+    },
+    {
+      "id": "aungi-ongi-75",
+      "row": 75,
+      "name": "Aungi/Ongi",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.74981",
+      "lon": "78.55375",
+      "indexPage": 256,
+      "temperature": "35–40"
+    },
+    {
+      "id": "sonagar-76",
+      "row": 76,
+      "name": "Sonagar",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.88611",
+      "lon": "78.67222",
+      "indexPage": 256,
+      "temperature": "27"
+    },
+    {
+      "id": "tunja-77",
+      "row": 77,
+      "name": "Tunja",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.89028",
+      "lon": "78.725",
+      "indexPage": 256,
+      "temperature": "55"
+    },
+    {
+      "id": "kharsali-78",
+      "row": 78,
+      "name": "Kharsali",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.74639",
+      "lon": "78.90333",
+      "indexPage": 256,
+      "temperature": "38"
+    },
+    {
+      "id": "gaurikund-79",
+      "row": 79,
+      "name": "Gaurikund",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.65389",
+      "lon": "79.02778",
+      "indexPage": 256,
+      "temperature": "54–56",
+      "profile": {
+        "pages": "28, 70–72",
+        "about": "Gaurikund is among the atlas’s significant northwest Himalayan thermal localities and is grouped with the Mandakini Valley sites."
+      }
+    },
+    {
+      "id": "sitel-80",
+      "row": 80,
+      "name": "Sitel",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.27667",
+      "lon": "79.55556",
+      "indexPage": 256,
+      "temperature": "40"
+    },
+    {
+      "id": "beda-81",
+      "row": 81,
+      "name": "Beda",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.6675",
+      "lon": "79.20833",
+      "indexPage": 256,
+      "temperature": "94"
+    },
+    {
+      "id": "badrinath-82",
+      "row": 82,
+      "name": "Badrinath",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.74472",
+      "lon": "79.49167",
+      "aliases": [
+        "Tapt Kund",
+        "Badrinath Dham",
+        "Garud Shila"
+      ],
+      "feature": 3,
+      "indexPage": 256,
+      "temperature": "55",
+      "profile": {
+        "pages": "80–81",
+        "about": "The thermal outlet at Tapt Kund, near Badrinath Dham temple, was reported at 55 °C with a discharge of over 120 litres per minute.",
+        "origin": "Isotopic data indicate that the water originates as precipitation. The atlas describes a deeper circulation component at Tapt Kund.",
+        "significance": "The spring lies within the Badrinath Dham temple precinct, on the right bank of the Alaknanda."
+      }
+    },
+    {
+      "id": "giborshila-83",
+      "row": 83,
+      "name": "Giborshila",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.69944",
+      "lon": "79.58889",
+      "indexPage": 256,
+      "temperature": "25"
+    },
+    {
+      "id": "helang-84",
+      "row": 84,
+      "name": "Helang",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.51931",
+      "lon": "79.49375",
+      "indexPage": 256,
+      "temperature": "67"
+    },
+    {
+      "id": "khirao-85",
+      "row": 85,
+      "name": "Khirao",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.68028",
+      "lon": "79.47139",
+      "indexPage": 256,
+      "temperature": "60"
+    },
+    {
+      "id": "loani-86",
+      "row": 86,
+      "name": "Loani",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.58889",
+      "lon": "79.525",
+      "indexPage": 256,
+      "temperature": "61"
+    },
+    {
+      "id": "gulabkoti-87",
+      "row": 87,
+      "name": "Gulabkoti",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.52222",
+      "lon": "79.49028",
+      "indexPage": 256,
+      "temperature": "51"
+    },
+    {
+      "id": "langsi-langsi-tapon-88",
+      "row": 88,
+      "name": "Langsi/ Langsi-Tapon",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.49639",
+      "lon": "79.47625",
+      "indexPage": 256,
+      "temperature": "50–56"
+    },
+    {
+      "id": "gari-1-89",
+      "row": 89,
+      "name": "Gari-1",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.49167",
+      "lon": "79.62917",
+      "indexPage": 256,
+      "temperature": "61"
+    },
+    {
+      "id": "joshimath-laoni-90",
+      "row": 90,
+      "name": "Joshimath (Laoni)",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.55778",
+      "lon": "79.56667",
+      "indexPage": 256,
+      "temperature": "29–64"
+    },
+    {
+      "id": "yong-91",
+      "row": 91,
+      "name": "Yong",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.74583",
+      "lon": "80.03222",
+      "indexPage": 256,
+      "temperature": "52"
+    },
+    {
+      "id": "sumnna-92",
+      "row": 92,
+      "name": "Sumnna",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.72778",
+      "lon": "80.025",
+      "indexPage": 256,
+      "temperature": "36"
+    },
+    {
+      "id": "bhapkund-93",
+      "row": 93,
+      "name": "Bhapkund",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.66806",
+      "lon": "79.84722",
+      "indexPage": 256,
+      "temperature": "28"
+    },
+    {
+      "id": "juma-94",
+      "row": 94,
+      "name": "Juma",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.6",
+      "lon": "79.80278",
+      "indexPage": 256,
+      "temperature": "62"
+    },
+    {
+      "id": "tapoban-95",
+      "row": 95,
+      "name": "Tapoban",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.49167",
+      "lon": "79.625",
+      "aliases": [
+        "Tapovan"
+      ],
+      "disambiguate": true,
+      "indexPage": 256,
+      "temperature": "59",
+      "profile": {
+        "pages": "75–79",
+        "about": "This workbook row is one of two records named Tapoban in Uttarakhand. The atlas describes a geothermal field along the Dhauliganga near Joshimath.",
+        "significance": "The atlas evaluated the wider field with drilling, geophysics and a geothermal circulation model."
+      }
+    },
+    {
+      "id": "ringi-tapoban-96",
+      "row": 96,
+      "name": "Ringi-Tapoban",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.49147",
+      "lon": "79.63733",
+      "aliases": [
+        "Ringi Tapovan"
+      ],
+      "indexPage": 256,
+      "temperature": "52",
+      "profile": {
+        "pages": "75",
+        "about": "A thermal outlet at the Ringi Nala temple was reported at 52 °C.",
+        "origin": "The water emerges through Tapoban quartzite."
+      }
+    },
+    {
+      "id": "tapoban-97",
+      "row": 97,
+      "name": "Tapoban",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.48869",
+      "lon": "79.65719",
+      "aliases": [
+        "Tapovan"
+      ],
+      "disambiguate": true,
+      "indexPage": 256,
+      "temperature": "94",
+      "profile": {
+        "pages": "75–79",
+        "about": "This workbook row is one of two records named Tapoban in Uttarakhand. The atlas describes a mix of spring and borehole outlets in the wider field."
+      }
+    },
+    {
+      "id": "paiyan-98",
+      "row": 98,
+      "name": "Paiyan",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.52083",
+      "lon": "79.60417",
+      "indexPage": 256,
+      "temperature": "51"
+    },
+    {
+      "id": "tapoban-agw-3-99",
+      "row": 99,
+      "name": "Tapoban (AGW-3)",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.48872",
+      "lon": "79.65722",
+      "aliases": [
+        "AGW-3",
+        "Tapovan AGW-3"
+      ],
+      "indexPage": 256,
+      "temperature": "94",
+      "profile": {
+        "pages": "75, 79",
+        "about": "AGW-3 near Saldhar recorded the highest temperature reported in the Tapoban field chapter.",
+        "origin": "The borehole intersects the Ghar Quartzite Member of the Helang Formation. The field model allows for heat from the local geothermal gradient and a possible intrusive body at depth.",
+        "significance": "The 94 °C measurement was made at a borehole."
+      }
+    },
+    {
+      "id": "tapoban-agw-2-100",
+      "row": 100,
+      "name": "Tapoban (AGW-2)",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.49144",
+      "lon": "79.64575",
+      "aliases": [
+        "AGW-2",
+        "Tapovan AGW-2"
+      ],
+      "indexPage": 256,
+      "temperature": "78.5",
+      "profile": {
+        "pages": "75",
+        "about": "The atlas reports 78.5 °C at Tapoban borehole AGW-2.",
+        "origin": "This outlet emerges through gneiss and schist in the Helang Formation."
+      }
+    },
+    {
+      "id": "ungiya-101",
+      "row": 101,
+      "name": "Ungiya",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.09169",
+      "lon": "79.40228",
+      "indexPage": 256,
+      "temperature": "32–34"
+    },
+    {
+      "id": "kharbagar-102",
+      "row": 102,
+      "name": "Kharbagar",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "29.99292",
+      "lon": "79.92917",
+      "indexPage": 257,
+      "temperature": "22–25"
+    },
+    {
+      "id": "devkuna-103",
+      "row": 103,
+      "name": "Devkuna",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "29.96628",
+      "lon": "80.09775",
+      "indexPage": 257,
+      "temperature": "32–36"
+    },
+    {
+      "id": "kaigarsang-104",
+      "row": 104,
+      "name": "Kaigarsang",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "29.96878",
+      "lon": "80.13331",
+      "disambiguate": true,
+      "indexPage": 257,
+      "temperature": "22–33"
+    },
+    {
+      "id": "kuiti-kuiti-quiti-105",
+      "row": 105,
+      "name": "Kuiti/Kuiti/Quiti",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "29.97914",
+      "lon": "80.13344",
+      "indexPage": 257,
+      "temperature": "17–21"
+    },
+    {
+      "id": "gharmora-106",
+      "row": 106,
+      "name": "Gharmora",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "29.98175",
+      "lon": "80.14111",
+      "indexPage": 257,
+      "temperature": "22–23"
+    },
+    {
+      "id": "jimghat-107",
+      "row": 107,
+      "name": "Jimghat",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.10167",
+      "lon": "80.2525",
+      "indexPage": 257,
+      "temperature": "56"
+    },
+    {
+      "id": "ugrail-108",
+      "row": 108,
+      "name": "Ugrail",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.09306",
+      "lon": "80.26111",
+      "indexPage": 257,
+      "temperature": "40"
+    },
+    {
+      "id": "badheli-109",
+      "row": 109,
+      "name": "Badheli",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.08244",
+      "lon": "80.27128",
+      "indexPage": 257,
+      "temperature": "40–43"
+    },
+    {
+      "id": "devbagar-110",
+      "row": 110,
+      "name": "Devbagar",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.05222",
+      "lon": "80.29167",
+      "indexPage": 257,
+      "temperature": "39"
+    },
+    {
+      "id": "sirtola-111",
+      "row": 111,
+      "name": "Sirtola",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "29.99833",
+      "lon": "80.31944",
+      "indexPage": 257,
+      "temperature": "35–40"
+    },
+    {
+      "id": "balati-112",
+      "row": 112,
+      "name": "Balati",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.14806",
+      "lon": "80.33972",
+      "indexPage": 257,
+      "temperature": "89"
+    },
+    {
+      "id": "madkot-113",
+      "row": 113,
+      "name": "Madkot",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.05008",
+      "lon": "80.30128",
+      "indexPage": 257,
+      "temperature": "45"
+    },
+    {
+      "id": "sera-114",
+      "row": 114,
+      "name": "Sera",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "29.99939",
+      "lon": "80.31742",
+      "indexPage": 257,
+      "temperature": "41"
+    },
+    {
+      "id": "basantkot-115",
+      "row": 115,
+      "name": "Basantkot",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.0875",
+      "lon": "80.28333",
+      "indexPage": 257,
+      "temperature": "45"
+    },
+    {
+      "id": "phalyati-116",
+      "row": 116,
+      "name": "Phalyati",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.1",
+      "lon": "80.26667",
+      "indexPage": 257,
+      "temperature": "41"
+    },
+    {
+      "id": "chbija-malla-117",
+      "row": 117,
+      "name": "Chbija Malla",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.07917",
+      "lon": "80.28333",
+      "indexPage": 257,
+      "temperature": "30"
+    },
+    {
+      "id": "kultham-118",
+      "row": 118,
+      "name": "Kultham",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.12083",
+      "lon": "80.25833",
+      "indexPage": 257,
+      "temperature": "56"
+    },
+    {
+      "id": "phagua-119",
+      "row": 119,
+      "name": "Phagua",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.04167",
+      "lon": "80.30833",
+      "indexPage": 257,
+      "temperature": "22.5"
+    },
+    {
+      "id": "nyu-120",
+      "row": 120,
+      "name": "Nyu",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.055",
+      "lon": "80.58889",
+      "indexPage": 257,
+      "temperature": "72"
+    },
+    {
+      "id": "dar-121",
+      "row": 121,
+      "name": "Dar",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.0775",
+      "lon": "80.59444",
+      "indexPage": 257,
+      "temperature": "79–82"
+    },
+    {
+      "id": "khemon-122",
+      "row": 122,
+      "name": "Khemon",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.02917",
+      "lon": "80.58028",
+      "indexPage": 257,
+      "temperature": "58"
+    },
+    {
+      "id": "kalapani-123",
+      "row": 123,
+      "name": "Kalapani",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.2125",
+      "lon": "80.93194",
+      "indexPage": 257,
+      "temperature": "30–62"
+    },
+    {
+      "id": "lamari-124",
+      "row": 124,
+      "name": "Lamari",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.06111",
+      "lon": "80.67778",
+      "indexPage": 257,
+      "temperature": "29"
+    },
+    {
+      "id": "jhamrigon-125",
+      "row": 125,
+      "name": "Jhamrigon",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.0375",
+      "lon": "80.58472",
+      "indexPage": 257,
+      "temperature": "70"
+    },
+    {
+      "id": "bheti-126",
+      "row": 126,
+      "name": "Bheti",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.02917",
+      "lon": "80.57917",
+      "indexPage": 257,
+      "temperature": "78"
+    },
+    {
+      "id": "sahashradhara-127",
+      "row": 127,
+      "name": "Sahashradhara",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.06667",
+      "lon": "78.13333",
+      "aliases": [
+        "Sahastradhara",
+        "Sahasradhara",
+        "Sahastradhara Dehradun"
+      ],
+      "indexPage": 257,
+      "temperature": "22–24"
+    },
+    {
+      "id": "garampani-128",
+      "row": 128,
+      "name": "Garampani",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "29.48333",
+      "lon": "79.48333",
+      "indexPage": 257,
+      "temperature": "23"
+    },
+    {
+      "id": "moram-129",
+      "row": 129,
+      "name": "Moram",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "29.96667",
+      "lon": "80.14167",
+      "indexPage": 257,
+      "temperature": "32"
+    },
+    {
+      "id": "tejam-bridge-130",
+      "row": 130,
+      "name": "Tejam Bridge",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "29.95278",
+      "lon": "80.13111",
+      "indexPage": 257
+    },
+    {
+      "id": "tambakund-131",
+      "row": 131,
+      "name": "Tambakund",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.77167",
+      "lon": "78.93833",
+      "indexPage": 257
+    },
+    {
+      "id": "sirga-132",
+      "row": 132,
+      "name": "Sirga",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "31.07361",
+      "lon": "78.225",
+      "indexPage": 257
+    },
+    {
+      "id": "sathing-133",
+      "row": 133,
+      "name": "Sathing",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.09167",
+      "lon": "80.29583",
+      "indexPage": 257
+    },
+    {
+      "id": "rampura-134",
+      "row": 134,
+      "name": "Rampura",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.70139",
+      "lon": "79.0625",
+      "indexPage": 257
+    },
+    {
+      "id": "ralam-gori-confluence-135",
+      "row": 135,
+      "name": "Ralam-Gori confluence",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.18472",
+      "lon": "80.41056",
+      "indexPage": 257
+    },
+    {
+      "id": "rachuli-136",
+      "row": 136,
+      "name": "Rachuli",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "29.96722",
+      "lon": "80.08333",
+      "indexPage": 257
+    },
+    {
+      "id": "namik-137",
+      "row": 137,
+      "name": "Namik",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.19167",
+      "lon": "80.11111",
+      "indexPage": 258
+    },
+    {
+      "id": "madhyamaheshwar-138",
+      "row": 138,
+      "name": "Madhyamaheshwar",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.98639",
+      "lon": "79.20833",
+      "indexPage": 258
+    },
+    {
+      "id": "lamiri-139",
+      "row": 139,
+      "name": "Lamiri",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.06111",
+      "lon": "80.67778",
+      "indexPage": 258
+    },
+    {
+      "id": "kaigarsang-140",
+      "row": 140,
+      "name": "Kaigarsang",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "29.97556",
+      "lon": "80.13111",
+      "disambiguate": true,
+      "indexPage": 258
+    },
+    {
+      "id": "hanumanchatti-141",
+      "row": 141,
+      "name": "Hanumanchatti",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.69944",
+      "lon": "79.58611",
+      "indexPage": 258,
+      "temperature": "17"
+    },
+    {
+      "id": "galagad-142",
+      "row": 142,
+      "name": "Galagad",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.025",
+      "lon": "80.725",
+      "indexPage": 258
+    },
+    {
+      "id": "dulam-143",
+      "row": 143,
+      "name": "Dulam",
+      "region": "Uttarakhand",
+      "kind": "Thermal spring",
+      "lat": "30.00444",
+      "lon": "79.90833",
+      "indexPage": 258
+    },
+    {
+      "id": "rishi-144",
+      "row": 144,
+      "name": "Rishi",
+      "region": "Sikkim",
+      "kind": "Thermal spring",
+      "lat": "27.24917",
+      "lon": "88.31028",
+      "aliases": [
+        "Reshi",
+        "Rishi Khola"
+      ],
+      "indexPage": 258,
+      "temperature": "39",
+      "profile": {
+        "pages": "83–85",
+        "about": "Rishi is one of the springs listed by GSI in Sikkim, where thermal springs are also known locally as Tatopani or Tsha-Chu.",
+        "significance": "The atlas records the site’s religious importance."
+      }
+    },
+    {
+      "id": "borong-145",
+      "row": 145,
+      "name": "Borong",
+      "region": "Sikkim",
+      "kind": "Thermal spring",
+      "lat": "27.36559",
+      "lon": "88.3277",
+      "indexPage": 258,
+      "temperature": "42",
+      "profile": {
+        "pages": "83",
+        "about": "Two thermal outlets occur on the left bank of the Rangit River, with reported flow of 10–30 litres per minute.",
+        "origin": "The outlets emerge through phyllite and schist along mapped lineaments."
+      }
+    },
+    {
+      "id": "polok-146",
+      "row": 146,
+      "name": "Polok",
+      "region": "Sikkim",
+      "kind": "Thermal spring",
+      "lat": "27.34896",
+      "lon": "88.32259",
+      "indexPage": 258,
+      "temperature": "60",
+      "profile": {
+        "pages": "83",
+        "about": "Polok is on the right bank of the Rangit River. The atlas reports a surface temperature of 60 °C.",
+        "origin": "The spring discharges through joints and fractures."
+      }
+    },
+    {
+      "id": "yumthang-147",
+      "row": 147,
+      "name": "Yumthang",
+      "region": "Sikkim",
+      "kind": "Thermal spring",
+      "lat": "27.8205",
+      "lon": "88.68615",
+      "feature": 10,
+      "indexPage": 258,
+      "temperature": "44",
+      "profile": {
+        "pages": "83–84",
+        "about": "GSI illustrates the 44 °C Yumthang spring near the Tista River.",
+        "significance": "The atlas identifies Yumthang as a site of religious importance."
+      }
+    },
+    {
+      "id": "yumesamdong-148",
+      "row": 148,
+      "name": "Yumesamdong",
+      "region": "Sikkim",
+      "kind": "Thermal spring",
+      "lat": "27.9176",
+      "lon": "88.6942",
+      "aliases": [
+        "Yumthang Zero Point",
+        "Yume Samdong"
+      ],
+      "indexPage": 258,
+      "temperature": "42–60",
+      "profile": {
+        "pages": "83–85",
+        "about": "The atlas describes three thermal outlets at Yumesamdong in northern Sikkim.",
+        "origin": "Mapped lineaments and fractures in banded gneiss guide discharge."
+      }
+    },
+    {
+      "id": "rangit-149",
+      "row": 149,
+      "name": "Rangit",
+      "region": "Sikkim",
+      "kind": "Thermal spring",
+      "lat": "27.31667",
+      "lon": "88.25",
+      "indexPage": 258
+    },
+    {
+      "id": "gangtok-150",
+      "row": 150,
+      "name": "Gangtok",
+      "region": "Sikkim",
+      "kind": "Thermal spring",
+      "lat": "27.33333",
+      "lon": "88.66667",
+      "indexPage": 258
+    },
+    {
+      "id": "ralong-151",
+      "row": 151,
+      "name": "Ralong",
+      "region": "Sikkim",
+      "kind": "Thermal spring",
+      "lat": "27.35014",
+      "lon": "88.32283",
+      "indexPage": 258
+    },
+    {
+      "id": "gangyap-152",
+      "row": 152,
+      "name": "Gangyap",
+      "region": "Sikkim",
+      "kind": "Thermal spring",
+      "lat": "27.34928",
+      "lon": "88.32244",
+      "indexPage": 258
+    },
+    {
+      "id": "tarum-153",
+      "row": 153,
+      "name": "Tarum",
+      "region": "Sikkim",
+      "kind": "Thermal spring",
+      "lat": "27.70872",
+      "lon": "88.6085",
+      "indexPage": 258
+    },
+    {
+      "id": "garampani-154",
+      "row": 154,
+      "name": "Garampani",
+      "region": "Assam",
+      "kind": "Thermal locality",
+      "lat": "25.5125",
+      "lon": "92.62917",
+      "indexPage": 258,
+      "temperature": "52–55",
+      "profile": {
+        "pages": "86",
+        "about": "The atlas records the historical Garampani spring in Dima Hasao and reports that it was inundated.",
+        "origin": "The historical spring emerged along a fault that cuts lower Tertiary sediments.",
+        "significance": "Water was formerly collected in a tank."
+      }
+    },
+    {
+      "id": "nambar-155",
+      "row": 155,
+      "name": "Nambar",
+      "region": "Assam",
+      "kind": "Thermal spring",
+      "lat": "26.39167",
+      "lon": "93.8825",
+      "aliases": [
+        "Nambor",
+        "Nambhar"
+      ],
+      "indexPage": 258,
+      "temperature": "35"
+    },
+    {
+      "id": "lumding-156",
+      "row": 156,
+      "name": "Lumding",
+      "region": "Assam",
+      "kind": "Thermal spring",
+      "lat": "25.79583",
+      "lon": "93.15417",
+      "indexPage": 258,
+      "temperature": "20"
+    },
+    {
+      "id": "jakrem-157",
+      "row": 157,
+      "name": "Jakrem",
+      "region": "Meghalaya",
+      "kind": "Thermal spring",
+      "lat": "25.4075",
+      "lon": "91.54444",
+      "aliases": [
+        "Jakhram"
+      ],
+      "indexPage": 258,
+      "temperature": "47",
+      "profile": {
+        "pages": "86",
+        "about": "The atlas records 47 °C at Jakrem near Umjaram in the Khasi Hills."
+      }
+    },
+    {
+      "id": "gelipong-158",
+      "row": 158,
+      "name": "Gelipong",
+      "region": "Meghalaya",
+      "kind": "Thermal spring",
+      "lat": "26.38667",
+      "lon": "93.88861",
+      "indexPage": 258,
+      "temperature": "25"
+    },
+    {
+      "id": "pungjian-159",
+      "row": 159,
+      "name": "Pungjian",
+      "region": "Meghalaya",
+      "kind": "Thermal spring",
+      "lat": "26.3875",
+      "lon": "93.86806",
+      "indexPage": 258,
+      "temperature": "30"
+    },
+    {
+      "id": "mendipatthar-160",
+      "row": 160,
+      "name": "Mendipatthar",
+      "region": "Meghalaya",
+      "kind": "Thermal spring",
+      "lat": "25.91389",
+      "lon": "90.6",
+      "aliases": [
+        "Mendipathar"
+      ],
+      "indexPage": 258,
+      "temperature": "30–32",
+      "profile": {
+        "pages": "86",
+        "about": "At Mendipathar, the atlas describes five warm discharges aligned east–west near the northern edge of the Shillong Plateau."
+      }
+    },
+    {
+      "id": "thingbu-161",
+      "row": 161,
+      "name": "Thingbu",
+      "region": "Arunachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "27.65378",
+      "lon": "92.11275",
+      "aliases": [
+        "Thingbu Tsachu"
+      ],
+      "feature": 12,
+      "indexPage": 258,
+      "temperature": "72",
+      "profile": {
+        "pages": "88–89, 97",
+        "about": "Thingbu is a thermal spring in Tawang district. GSI describes it as the warmest spring measured during the cited local survey.",
+        "origin": "Discharge is associated with gneiss and migmatite of the Sela Group. Isotopes in the regional survey indicate recharge from precipitation."
+      }
+    },
+    {
+      "id": "dirang-162",
+      "row": 162,
+      "name": "Dirang",
+      "region": "Arunachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "27.37858",
+      "lon": "92.23181",
+      "indexPage": 258,
+      "temperature": "29–32",
+      "profile": {
+        "pages": "88–89",
+        "about": "Dirang is one of the named thermal localities in the atlas’s survey of Arunachal Pradesh."
+      }
+    },
+    {
+      "id": "chetu-163",
+      "row": 163,
+      "name": "Chetu",
+      "region": "Arunachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "28.41667",
+      "lon": "93.43333",
+      "indexPage": 258,
+      "temperature": "38"
+    },
+    {
+      "id": "taksing-164",
+      "row": 164,
+      "name": "Taksing",
+      "region": "Arunachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "28.33333",
+      "lon": "93.41667",
+      "indexPage": 258,
+      "temperature": "57",
+      "profile": {
+        "pages": "88, 97",
+        "about": "GSI illustrates a 57 °C hot spring at Taksing in Upper Subansiri district.",
+        "origin": "The atlas associates spring clusters in this area with sheared and fractured marble and phyllite."
+      }
+    },
+    {
+      "id": "kitpi-165",
+      "row": 165,
+      "name": "Kitpi",
+      "region": "Arunachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "27.58806",
+      "lon": "91.87222",
+      "indexPage": 258,
+      "temperature": "45–48"
+    },
+    {
+      "id": "bhaukpong-166",
+      "row": 166,
+      "name": "Bhaukpong",
+      "region": "Arunachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "27.0125",
+      "lon": "92.63333",
+      "aliases": [
+        "Bhalukpong"
+      ],
+      "indexPage": 258
+    },
+    {
+      "id": "maja-167",
+      "row": 167,
+      "name": "Maja",
+      "region": "Arunachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "28.45833",
+      "lon": "93.41667",
+      "indexPage": 258,
+      "temperature": "38"
+    },
+    {
+      "id": "tawang-168",
+      "row": 168,
+      "name": "Tawang",
+      "region": "Arunachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "27.55",
+      "lon": "91.91667",
+      "indexPage": 258
+    },
+    {
+      "id": "tali-169",
+      "row": 169,
+      "name": "Tali",
+      "region": "Arunachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "27.975",
+      "lon": "93.71944",
+      "indexPage": 258
+    },
+    {
+      "id": "rigia-170",
+      "row": 170,
+      "name": "Rigia",
+      "region": "Arunachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "28.45",
+      "lon": "95.4",
+      "indexPage": 258
+    },
+    {
+      "id": "bomdila-171",
+      "row": 171,
+      "name": "Bomdila",
+      "region": "Arunachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "27.26056",
+      "lon": "92.42222",
+      "indexPage": 258
+    },
+    {
+      "id": "braskar-broxer-172",
+      "row": 172,
+      "name": "Braskar (Broxer)",
+      "region": "Arunachal Pradesh",
+      "kind": "Thermal spring",
+      "lat": "27.62778",
+      "lon": "92.02944",
+      "aliases": [
+        "Broxer",
+        "Brakser"
+      ],
+      "indexPage": 259,
+      "temperature": "33"
+    },
+    {
+      "id": "sohna-173",
+      "row": 173,
+      "name": "Sohna",
+      "region": "Haryana",
+      "kind": "Thermal spring",
+      "lat": "28.25",
+      "lon": "77.06667",
+      "aliases": [
+        "Shiv Kund",
+        "Sohna Gurgaon",
+        "Sohna Gurugram"
+      ],
+      "indexPage": 259,
+      "temperature": "46",
+      "profile": {
+        "pages": "100–104",
+        "about": "The atlas reports 46 °C at the Shiv Kund in Sohna.",
+        "origin": "The thermal field is bordered by several ridges in the rocks of the Delhi Supergroup.",
+        "significance": "The atlas discusses the local low-temperature resource for bathing and other direct uses."
+      }
+    },
+    {
+      "id": "kadma-174",
+      "row": 174,
+      "name": "Kadma",
+      "region": "Haryana",
+      "kind": "Thermal spring",
+      "lat": "28.44806",
+      "lon": "76.05583",
+      "indexPage": 259,
+      "temperature": "40–55",
+      "profile": {
+        "pages": "100",
+        "about": "GSI describes three spouts at Kadma, measured at 40, 53 and 55 °C.",
+        "origin": "The outlets lie along northeast–southwest trending ridges."
+      }
+    },
+    {
+      "id": "un-175",
+      "row": 175,
+      "name": "Un",
+      "region": "Haryana",
+      "kind": "Thermal spring",
+      "lat": "28.45278",
+      "lon": "76.06917",
+      "indexPage": 259,
+      "temperature": "36–40",
+      "profile": {
+        "pages": "100",
+        "about": "GSI reports two outlets at Un, at 36 and 40 °C.",
+        "origin": "The outlets follow the northeast–southwest ridge system."
+      }
+    },
+    {
+      "id": "didwana-176",
+      "row": 176,
+      "name": "Didwana",
+      "region": "Rajasthan",
+      "kind": "Well or borehole",
+      "lat": "26.59167",
+      "lon": "76.59167",
+      "indexPage": 259,
+      "temperature": "37–48",
+      "profile": {
+        "pages": "105–107",
+        "about": "Didwana is mapped as a thermal well within the Toda Bhim–Lalsot belt."
+      }
+    },
+    {
+      "id": "dantwar-177",
+      "row": 177,
+      "name": "Dantwar",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.45306",
+      "lon": "74.333",
+      "indexPage": 259,
+      "temperature": "47"
+    },
+    {
+      "id": "dhaota-178",
+      "row": 178,
+      "name": "Dhaota",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.44667",
+      "lon": "75.8",
+      "indexPage": 259,
+      "temperature": "39"
+    },
+    {
+      "id": "toda-bhim-179",
+      "row": 179,
+      "name": "Toda-Bhim",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.44861",
+      "lon": "76.8167",
+      "indexPage": 259,
+      "temperature": "56"
+    },
+    {
+      "id": "khatmaur-180",
+      "row": 180,
+      "name": "Khatmaur",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.44389",
+      "lon": "76.883",
+      "indexPage": 259,
+      "temperature": "36"
+    },
+    {
+      "id": "rindli-181",
+      "row": 181,
+      "name": "Rindli",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.45",
+      "lon": "75.67",
+      "indexPage": 259,
+      "temperature": "40"
+    },
+    {
+      "id": "parsad-182",
+      "row": 182,
+      "name": "Parsad",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "24.40361",
+      "lon": "75.4",
+      "indexPage": 259,
+      "temperature": "35.5"
+    },
+    {
+      "id": "gharmohan-183",
+      "row": 183,
+      "name": "Gharmohan",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.445",
+      "lon": "73.7",
+      "indexPage": 259,
+      "temperature": "35"
+    },
+    {
+      "id": "manmnaj-184",
+      "row": 184,
+      "name": "Manmnaj",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.44806",
+      "lon": "76.683",
+      "indexPage": 259,
+      "temperature": "40"
+    },
+    {
+      "id": "patoli-185",
+      "row": 185,
+      "name": "Patoli",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.44694",
+      "lon": "75.6833",
+      "indexPage": 259,
+      "temperature": "39–42"
+    },
+    {
+      "id": "karanpura-186",
+      "row": 186,
+      "name": "Karanpura",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.44111",
+      "lon": "75.8667",
+      "indexPage": 259,
+      "temperature": "38–40"
+    },
+    {
+      "id": "kuagaon-187",
+      "row": 187,
+      "name": "Kuagaon",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.44556",
+      "lon": "75.25",
+      "indexPage": 259,
+      "temperature": "35.5"
+    },
+    {
+      "id": "koora-188",
+      "row": 188,
+      "name": "Koora",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "24.40556",
+      "lon": "73.63333",
+      "indexPage": 259,
+      "temperature": "30–35"
+    },
+    {
+      "id": "kevrakalan-kevrakhurd-189",
+      "row": 189,
+      "name": "Kevrakalan Kevrakhurd",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "24.41389",
+      "lon": "73.75028",
+      "indexPage": 259,
+      "temperature": "30–35"
+    },
+    {
+      "id": "tarmeshwar-mahadev-190",
+      "row": 190,
+      "name": "Tarmeshwar Mahadev",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "24.21944",
+      "lon": "73.71667",
+      "indexPage": 259,
+      "temperature": "35.5"
+    },
+    {
+      "id": "gura-ponkh-191",
+      "row": 191,
+      "name": "Gura-Ponkh",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.31944",
+      "lon": "75.66667",
+      "indexPage": 259,
+      "temperature": "43"
+    },
+    {
+      "id": "lohargal-192",
+      "row": 192,
+      "name": "Lohargal",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.66667",
+      "lon": "75.43333",
+      "indexPage": 259,
+      "temperature": "30"
+    },
+    {
+      "id": "khatumar-193",
+      "row": 193,
+      "name": "Khatumar",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.63333",
+      "lon": "76.45",
+      "indexPage": 259,
+      "temperature": "36"
+    },
+    {
+      "id": "mandavar-194",
+      "row": 194,
+      "name": "Mandavar",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.15556",
+      "lon": "76.86194",
+      "indexPage": 259,
+      "temperature": "37"
+    },
+    {
+      "id": "mohanpur-195",
+      "row": 195,
+      "name": "Mohanpur",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27",
+      "lon": "77",
+      "indexPage": 259,
+      "temperature": "51"
+    },
+    {
+      "id": "matmoj-196",
+      "row": 196,
+      "name": "Matmoj",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.89444",
+      "lon": "76.85",
+      "indexPage": 259,
+      "temperature": "54"
+    },
+    {
+      "id": "timawa-197",
+      "row": 197,
+      "name": "Timawa",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.79583",
+      "lon": "76.70833",
+      "indexPage": 259,
+      "temperature": "51"
+    },
+    {
+      "id": "monmoj-mod-198",
+      "row": 198,
+      "name": "Monmoj Mod",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.89694",
+      "lon": "76.82083",
+      "indexPage": 259,
+      "temperature": "44",
+      "profile": {
+        "pages": "105–107",
+        "about": "Monmoj Mod is in the atlas’s survey of thermal manifestations of Rajasthan."
+      }
+    },
+    {
+      "id": "narhepur-199",
+      "row": 199,
+      "name": "Narhepur",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.03694",
+      "lon": "77.08417",
+      "indexPage": 259,
+      "temperature": "44"
+    },
+    {
+      "id": "khinni-200",
+      "row": 200,
+      "name": "Khinni",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.99611",
+      "lon": "77.01556",
+      "indexPage": 259,
+      "temperature": "50"
+    },
+    {
+      "id": "nithar-201",
+      "row": 201,
+      "name": "Nithar",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.98556",
+      "lon": "77.02111",
+      "indexPage": 259,
+      "temperature": "44"
+    },
+    {
+      "id": "baroli-202",
+      "row": 202,
+      "name": "Baroli",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.04722",
+      "lon": "77.10028",
+      "indexPage": 259,
+      "temperature": "40"
+    },
+    {
+      "id": "rindri-203",
+      "row": 203,
+      "name": "Rindri",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.13472",
+      "lon": "76.84611",
+      "indexPage": 259,
+      "temperature": "44"
+    },
+    {
+      "id": "karanpur-204",
+      "row": 204,
+      "name": "Karanpur",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.98556",
+      "lon": "77.02111",
+      "indexPage": 259,
+      "temperature": "45"
+    },
+    {
+      "id": "dalrin-205",
+      "row": 205,
+      "name": "Dalrin",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.19",
+      "lon": "76.94639",
+      "indexPage": 259,
+      "temperature": "50"
+    },
+    {
+      "id": "ganeshwar-206",
+      "row": 206,
+      "name": "Ganeshwar",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.66667",
+      "lon": "75.82167",
+      "indexPage": 260,
+      "temperature": "40",
+      "profile": {
+        "pages": "105–107",
+        "about": "The atlas identifies and photographs Ganeshwar as a hot spring in Sikar district."
+      }
+    },
+    {
+      "id": "jhaj-rampur-207",
+      "row": 207,
+      "name": "Jhaj-Rampur",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.14667",
+      "lon": "76.62611",
+      "indexPage": 260,
+      "temperature": "34"
+    },
+    {
+      "id": "adavat-208",
+      "row": 208,
+      "name": "Adavat",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "24.29028",
+      "lon": "73.73333",
+      "indexPage": 260
+    },
+    {
+      "id": "akwali-209",
+      "row": 209,
+      "name": "Akwali",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.9",
+      "lon": "75.8",
+      "indexPage": 260
+    },
+    {
+      "id": "bhaloth-210",
+      "row": 210,
+      "name": "Bhaloth",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "28.18333",
+      "lon": "76.01667",
+      "indexPage": 260
+    },
+    {
+      "id": "bhakri-211",
+      "row": 211,
+      "name": "Bhakri",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.76667",
+      "lon": "74.51667",
+      "indexPage": 260
+    },
+    {
+      "id": "bhojawas-212",
+      "row": 212,
+      "name": "Bhojawas",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "25.68333",
+      "lon": "73.76667",
+      "indexPage": 260
+    },
+    {
+      "id": "devi-mata-213",
+      "row": 213,
+      "name": "Devi Mata",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "24.40556",
+      "lon": "73.6",
+      "indexPage": 260
+    },
+    {
+      "id": "dhanota-214",
+      "row": 214,
+      "name": "Dhanota",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.75",
+      "lon": "75.55",
+      "indexPage": 260
+    },
+    {
+      "id": "gangar-215",
+      "row": 215,
+      "name": "Gangar",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "25.23611",
+      "lon": "74.74583",
+      "indexPage": 260
+    },
+    {
+      "id": "gijgarh-216",
+      "row": 216,
+      "name": "Gijgarh",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.88333",
+      "lon": "76.63333",
+      "indexPage": 260
+    },
+    {
+      "id": "gudha-217",
+      "row": 217,
+      "name": "Gudha",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.76667",
+      "lon": "76.73333",
+      "indexPage": 260
+    },
+    {
+      "id": "jetpur-218",
+      "row": 218,
+      "name": "Jetpur",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "28.28333",
+      "lon": "75.96667",
+      "indexPage": 260
+    },
+    {
+      "id": "khora-ka-bagh-219",
+      "row": 219,
+      "name": "Khora Ka Bagh",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.80833",
+      "lon": "76.64583",
+      "indexPage": 260
+    },
+    {
+      "id": "kirodi-220",
+      "row": 220,
+      "name": "Kirodi",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.7",
+      "lon": "75.46667",
+      "indexPage": 260
+    },
+    {
+      "id": "kuaiji-221",
+      "row": 221,
+      "name": "Kuaiji",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "25.76667",
+      "lon": "76.33333",
+      "indexPage": 260
+    },
+    {
+      "id": "kuogaon-222",
+      "row": 222,
+      "name": "Kuogaon",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.73333",
+      "lon": "76.73333",
+      "indexPage": 260
+    },
+    {
+      "id": "narayini-mata-223",
+      "row": 223,
+      "name": "Narayini Mata",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.2",
+      "lon": "76.71667",
+      "indexPage": 260
+    },
+    {
+      "id": "nawakuudu-224",
+      "row": 224,
+      "name": "Nawakuudu",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "25.56667",
+      "lon": "73.53333",
+      "indexPage": 260
+    },
+    {
+      "id": "parai-225",
+      "row": 225,
+      "name": "Parai",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "24.18333",
+      "lon": "73.68833",
+      "indexPage": 260
+    },
+    {
+      "id": "rewali-226",
+      "row": 226,
+      "name": "Rewali",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.58333",
+      "lon": "76.45",
+      "indexPage": 260
+    },
+    {
+      "id": "rewasa-kund-227",
+      "row": 227,
+      "name": "Rewasa Kund",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "26.70833",
+      "lon": "76.52222",
+      "indexPage": 260
+    },
+    {
+      "id": "sakrai-228",
+      "row": 228,
+      "name": "Sakrai",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.6",
+      "lon": "75.45",
+      "indexPage": 260
+    },
+    {
+      "id": "talbrik-229",
+      "row": 229,
+      "name": "Talbrik",
+      "region": "Rajasthan",
+      "kind": "Thermal locality",
+      "lat": "27.5",
+      "lon": "76.41667",
+      "indexPage": 260
+    },
+    {
+      "id": "unai-230",
+      "row": 230,
+      "name": "Unai",
+      "region": "Gujarat",
+      "kind": "Dry or blocked spring",
+      "lat": "20.85",
+      "lon": "73.4",
+      "indexPage": 260,
+      "profile": {
+        "pages": "108–109, 260",
+        "about": "Unai hot spring lies within the Unai Mata Temple in Navsari district. The atlas reports it dried out in 2016.",
+        "significance": "The spring is associated with the temple."
+      }
+    },
+    {
+      "id": "gogha-231",
+      "row": 231,
+      "name": "Gogha",
+      "region": "Gujarat",
+      "kind": "Dry or blocked spring",
+      "lat": "21.68139",
+      "lon": "72.92889",
+      "indexPage": 260,
+      "profile": {
+        "pages": "109, 260",
+        "about": "The atlas reports that the Gogha outlet was blocked by a cement platform to address methane released at the site."
+      }
+    },
+    {
+      "id": "dholera-232",
+      "row": 232,
+      "name": "Dholera",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.25",
+      "lon": "72.2",
+      "feature": 7,
+      "indexPage": 260,
+      "temperature": "47",
+      "profile": {
+        "pages": "108–111",
+        "about": "Dholera is a thermal locality in the Cambay Basin. GSI reports a maximum recorded flow of 400 litres per minute and describes nearby shallow borewells.",
+        "origin": "The locality lies in a structurally controlled geothermal area near the Cambay graben.",
+        "significance": "A study cited by the atlas explored the use of geothermal water for cooling."
+      }
+    },
+    {
+      "id": "tulsi-shyam-233",
+      "row": 233,
+      "name": "Tulsi Shyam",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "21.13333",
+      "lon": "71.08333",
+      "aliases": [
+        "Tulsishyam",
+        "Tulshishyam"
+      ],
+      "indexPage": 260,
+      "temperature": "54",
+      "profile": {
+        "pages": "108–109",
+        "about": "At Tulsishyam, heated water accumulates in a masonry-lined kund.",
+        "origin": "The spring flows from joints and fractures in basalt.",
+        "significance": "The atlas gives an estimated reservoir temperature of 110–150 °C, higher than the surface reading."
+      }
+    },
+    {
+      "id": "cambay-well-no-5-234",
+      "row": 234,
+      "name": "Cambay well no.5",
+      "region": "Gujarat",
+      "kind": "Well or borehole",
+      "lat": "22.23333",
+      "lon": "72.68333",
+      "indexPage": 260,
+      "temperature": "100",
+      "profile": {
+        "pages": "260",
+        "about": "The atlas’s locality index lists this well separately from the springs of Gujarat."
+      }
+    },
+    {
+      "id": "chhabasar-235",
+      "row": 235,
+      "name": "Chhabasar",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.805",
+      "lon": "72.26472",
+      "indexPage": 260
+    },
+    {
+      "id": "harsan-236",
+      "row": 236,
+      "name": "Harsan",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "23.36667",
+      "lon": "77.08333",
+      "note": "The workbook longitude is 77.08333° E. The GSI index prints 73°05′00″ E. The map link uses the workbook coordinate.",
+      "indexPage": 260,
+      "temperature": "30"
+    },
+    {
+      "id": "maktupur-237",
+      "row": 237,
+      "name": "Maktupur",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "23.83056",
+      "lon": "72.36583",
+      "indexPage": 260,
+      "temperature": "41–42"
+    },
+    {
+      "id": "tuwa-238",
+      "row": 238,
+      "name": "Tuwa",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.8",
+      "lon": "73.56667",
+      "indexPage": 260,
+      "temperature": "32–61",
+      "profile": {
+        "pages": "109",
+        "about": "The atlas reports several warm outlets at Tuwa, with a sulphurous odour and weak gas release.",
+        "significance": "The waters have historically been used for bathing."
+      }
+    },
+    {
+      "id": "khedapod-239",
+      "row": 239,
+      "name": "Khedapod",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "23.33333",
+      "lon": "73.93333",
+      "indexPage": 260,
+      "temperature": "39.5"
+    },
+    {
+      "id": "bhadiyad-240",
+      "row": 240,
+      "name": "Bhadiyad",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.27789",
+      "lon": "72.16917",
+      "indexPage": 260,
+      "temperature": "42"
+    },
+    {
+      "id": "bagerdara-241",
+      "row": 241,
+      "name": "Bagerdara",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.63889",
+      "lon": "72.20417",
+      "indexPage": 261,
+      "temperature": "43.5"
+    },
+    {
+      "id": "mithapur-242",
+      "row": 242,
+      "name": "Mithapur",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.6125",
+      "lon": "72.125",
+      "indexPage": 261,
+      "temperature": "36"
+    },
+    {
+      "id": "gundi-243",
+      "row": 243,
+      "name": "Gundi",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.55",
+      "lon": "72.22917",
+      "indexPage": 261,
+      "temperature": "42"
+    },
+    {
+      "id": "bhumali-244",
+      "row": 244,
+      "name": "Bhumali",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.54917",
+      "lon": "72.33333",
+      "indexPage": 261,
+      "temperature": "41"
+    },
+    {
+      "id": "vithalgadi-245",
+      "row": 245,
+      "name": "Vithalgadi",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.98825",
+      "lon": "71.97417",
+      "indexPage": 261,
+      "temperature": "41"
+    },
+    {
+      "id": "lasundra-246",
+      "row": 246,
+      "name": "Lasundra",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.91667",
+      "lon": "73.2",
+      "indexPage": 261,
+      "temperature": "41–55",
+      "profile": {
+        "pages": "109",
+        "about": "GSI describes eight thermal outlets near Lasundra village.",
+        "origin": "Northeast–southwest joints in basalt control the discharge."
+      }
+    },
+    {
+      "id": "varana-247",
+      "row": 247,
+      "name": "Varana",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "23.72667",
+      "lon": "71.72478",
+      "indexPage": 261,
+      "temperature": "38"
+    },
+    {
+      "id": "lalpur-248",
+      "row": 248,
+      "name": "Lalpur",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.20033",
+      "lon": "69.96419",
+      "indexPage": 261,
+      "temperature": "48"
+    },
+    {
+      "id": "jikyadi-249",
+      "row": 249,
+      "name": "Jikyadi",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "21.25511",
+      "lon": "71.27817",
+      "indexPage": 261,
+      "temperature": "40–41"
+    },
+    {
+      "id": "vankiya-250",
+      "row": 250,
+      "name": "Vankiya",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "21.22847",
+      "lon": "71.25244",
+      "indexPage": 261,
+      "temperature": "45"
+    },
+    {
+      "id": "lagva-251",
+      "row": 251,
+      "name": "Lagva",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.74219",
+      "lon": "72.29497",
+      "indexPage": 261,
+      "temperature": "33"
+    },
+    {
+      "id": "bavla-252",
+      "row": 252,
+      "name": "Bavla",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.83406",
+      "lon": "72.366",
+      "indexPage": 261,
+      "temperature": "35"
+    },
+    {
+      "id": "kawa-253",
+      "row": 253,
+      "name": "Kawa",
+      "region": "Gujarat",
+      "kind": "Thermal spring",
+      "lat": "22.06667",
+      "lon": "72.78333",
+      "indexPage": 261
+    },
+    {
+      "id": "saitvli-254",
+      "row": 254,
+      "name": "Saitvli",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "19.6293",
+      "lon": "72.91016",
+      "context": "West Coast",
+      "aliases": [
+        "Sativali",
+        "Sativli"
+      ],
+      "indexPage": 261,
+      "temperature": "41.6–59.9",
+      "profile": {
+        "pages": "121–125",
+        "about": "Sativali has hot outlets around a Shiva temple and nearby agricultural land.",
+        "origin": "This cluster is part of the fractured Deccan basalt terrain of the West Coast belt."
+      }
+    },
+    {
+      "id": "haloli-255",
+      "row": 255,
+      "name": "Haloli",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "19.6795",
+      "lon": "72.90255",
+      "context": "West Coast",
+      "indexPage": 261,
+      "temperature": "41",
+      "profile": {
+        "pages": "121–125",
+        "about": "The Hāloli outlet is described alongside Sativali and Paduspada in the atlas’s Palghar survey."
+      }
+    },
+    {
+      "id": "paduspada-256",
+      "row": 256,
+      "name": "Paduspada",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "19.6963",
+      "lon": "72.90558",
+      "context": "West Coast",
+      "indexPage": 261,
+      "temperature": "36–40",
+      "profile": {
+        "pages": "121–125",
+        "about": "GSI describes three thermal outlets at Paduspada, grouped with the Sativali–Haloli field."
+      }
+    },
+    {
+      "id": "ganeshpuri-257",
+      "row": 257,
+      "name": "Ganeshpuri",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "19.50719",
+      "lon": "73.01513",
+      "context": "West Coast",
+      "feature": 13,
+      "indexPage": 261,
+      "temperature": "43–59",
+      "profile": {
+        "pages": "126–128",
+        "about": "The atlas describes ten spouts in the Ganeshpuri part of the Tansa River thermal area.",
+        "origin": "Isotope results indicate water derived from precipitation. Fractures and dyke margins are visible in the thermal field."
+      }
+    },
+    {
+      "id": "aklohi-258",
+      "row": 258,
+      "name": "Aklohi",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "19.49558",
+      "lon": "73.03333",
+      "context": "West Coast",
+      "aliases": [
+        "Akloli",
+        "Aklole"
+      ],
+      "indexPage": 261,
+      "temperature": "46–50",
+      "profile": {
+        "pages": "126–128",
+        "about": "Akloli’s thermal outlets are near a temple on the left bank of the Tansa River. GSI notes gas release and a sulphurous odour.",
+        "origin": "Fracture zones in Deccan basalt guide discharge around Akloli."
+      }
+    },
+    {
+      "id": "pali-259",
+      "row": 259,
+      "name": "Pali",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "18.55697",
+      "lon": "73.21822",
+      "context": "West Coast",
+      "indexPage": 261,
+      "temperature": "42.3"
+    },
+    {
+      "id": "sov-260",
+      "row": 260,
+      "name": "Sov",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "18.17133",
+      "lon": "73.38511",
+      "context": "West Coast",
+      "indexPage": 261,
+      "temperature": "41.2"
+    },
+    {
+      "id": "vadavali-261",
+      "row": 261,
+      "name": "Vadavali",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "18.07988",
+      "lon": "73.44325",
+      "context": "West Coast",
+      "indexPage": 261,
+      "temperature": "33.2"
+    },
+    {
+      "id": "nhavre-tamhane-262",
+      "row": 262,
+      "name": "nhavre (Tamhane)",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "17.94533",
+      "lon": "73.19233",
+      "context": "West Coast",
+      "aliases": [
+        "Unhavre Tamhane",
+        "Unhavare Tamhane"
+      ],
+      "indexPage": 261,
+      "temperature": "49–50.8",
+      "profile": {
+        "pages": "129–132",
+        "about": "The atlas describes Unhavre–Tamhane separately from Unhavre–Khed. The Tamhane spring was reported flowing at about 40–45 litres per minute.",
+        "origin": "Fractures and faults in basalt provide possible fluid pathways."
+      }
+    },
+    {
+      "id": "khed-263",
+      "row": 263,
+      "name": "Khed",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "17.72183",
+      "lon": "73.39333",
+      "context": "West Coast",
+      "indexPage": 261,
+      "temperature": "35"
+    },
+    {
+      "id": "unhavre-khed-264",
+      "row": 264,
+      "name": "Unhavre (Khed)",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "17.28649",
+      "lon": "73.31963",
+      "context": "West Coast",
+      "aliases": [
+        "Unhavare Khed",
+        "Unhavre Khed"
+      ],
+      "indexPage": 261,
+      "temperature": "69–70",
+      "profile": {
+        "pages": "129–131",
+        "about": "Unhavre–Khed is one of the warmer surface manifestations in the West Coast geothermal belt.",
+        "origin": "GSI investigated subsurface conductive zones that may be related to fractures and faults."
+      }
+    },
+    {
+      "id": "aravali-265",
+      "row": 265,
+      "name": "Aravali",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "17.31636",
+      "lon": "73.52222",
+      "context": "West Coast",
+      "indexPage": 261,
+      "temperature": "43–44.5",
+      "profile": {
+        "pages": "134–136",
+        "about": "The atlas describes one thermal outlet in the Gad River floodplain with mild gas activity. A separate nearby well at Kokare yielded 54 °C water."
+      }
+    },
+    {
+      "id": "rajawadi-266",
+      "row": 266,
+      "name": "Rajawadi",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "17.23963",
+      "lon": "73.5618",
+      "context": "West Coast",
+      "indexPage": 261,
+      "temperature": "53.5–59.5",
+      "profile": {
+        "pages": "134–136",
+        "about": "The Rajawadi spring is near a temple southeast of the village.",
+        "origin": "Near-surface conductive zones in the Aravali–Tural–Rajawadi area are associated with fractures and faults."
+      }
+    },
+    {
+      "id": "tural-267",
+      "row": 267,
+      "name": "Tural",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "17.24925",
+      "lon": "73.55441",
+      "context": "West Coast",
+      "indexPage": 261,
+      "temperature": "62.5–63.5",
+      "profile": {
+        "pages": "134–139",
+        "about": "Tural forms part of the Aravali–Tural–Rajawadi group documented in Ratnagiri district.",
+        "origin": "GSI investigated potential fracture-controlled zones beneath the field."
+      }
+    },
+    {
+      "id": "sangameshwar-268",
+      "row": 268,
+      "name": "Sangameshwar",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "17.1915",
+      "lon": "73.56866",
+      "context": "West Coast",
+      "indexPage": 261,
+      "temperature": "40"
+    },
+    {
+      "id": "math-269",
+      "row": 269,
+      "name": "Math",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "16.9343",
+      "lon": "73.49741",
+      "context": "West Coast",
+      "indexPage": 261,
+      "temperature": "38.3"
+    },
+    {
+      "id": "rajapur-270",
+      "row": 270,
+      "name": "Rajapur",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "16.64566",
+      "lon": "73.53111",
+      "context": "West Coast",
+      "indexPage": 261,
+      "temperature": "42.1"
+    },
+    {
+      "id": "unapdeo-271",
+      "row": 271,
+      "name": "Unapdeo",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "21.26586",
+      "lon": "73.43161",
+      "context": "Satpura–Tapi",
+      "note": "The workbook longitude is 73.43161° E. The GSI index prints 75°25′53.79″ E. The map link uses the workbook coordinate.",
+      "indexPage": 261,
+      "temperature": "35–57",
+      "profile": {
+        "pages": "141–146",
+        "about": "Unapdeo is a field in Jalgaon district. The atlas records spring outlets as well as flowing boreholes.",
+        "origin": "Faulted and fractured Deccan trap rocks help control circulation. Isotopes indicate that much of the water originates as precipitation.",
+        "significance": "The hot spring has religious and tourism significance and has been investigated through exploratory drilling."
+      }
+    },
+    {
+      "id": "ramtalab-dried-272",
+      "row": 272,
+      "name": "Ramtalab (dried)",
+      "region": "Maharashtra",
+      "kind": "Dry or blocked spring",
+      "lat": "21.28294",
+      "lon": "75.40994",
+      "context": "Satpura–Tapi",
+      "indexPage": 261,
+      "profile": {
+        "pages": "141, 261",
+        "about": "The atlas records historical thermal activity in the Unapdeo area and lists Ramtalab as dried."
+      }
+    },
+    {
+      "id": "nazardeo-273",
+      "row": 273,
+      "name": "Nazardeo",
+      "region": "Maharashtra",
+      "kind": "Dry or blocked spring",
+      "lat": "21.30788",
+      "lon": "75.37575",
+      "context": "Satpura–Tapi",
+      "indexPage": 261
+    },
+    {
+      "id": "kundwa-274",
+      "row": 274,
+      "name": "Kundwa",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "21.63252",
+      "lon": "74.0558",
+      "context": "Satpura–Tapi",
+      "indexPage": 261,
+      "temperature": "41.7",
+      "profile": {
+        "pages": "150–153",
+        "about": "Kundwa is one of a group of three springs studied together by GSI. The atlas records a flow of about 5 litres per minute."
+      }
+    },
+    {
+      "id": "anakdeo-dara-275",
+      "row": 275,
+      "name": "Anakdeo (Dara)",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "21.72994",
+      "lon": "74.44211",
+      "context": "Satpura–Tapi",
+      "indexPage": 262,
+      "temperature": "43.1–43.2",
+      "profile": {
+        "pages": "150–153",
+        "about": "Anakdeo is part of the Kundwa–Anakdeo–Ratanpura group in Nandurbar."
+      }
+    },
+    {
+      "id": "ratanpura-276",
+      "row": 276,
+      "name": "Ratanpura",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "21.69691",
+      "lon": "74.37813",
+      "context": "Satpura–Tapi",
+      "indexPage": 262,
+      "temperature": "43.3",
+      "profile": {
+        "pages": "150–153",
+        "about": "The atlas describes the Ratanpura outlet in the Nandurbar field, where dykes and fracture zones are mapped."
+      }
+    },
+    {
+      "id": "indwa-277",
+      "row": 277,
+      "name": "Indwa",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "21.2252",
+      "lon": "74.45156",
+      "context": "Satpura–Tapi",
+      "indexPage": 262,
+      "temperature": "38.7"
+    },
+    {
+      "id": "unkeshwar-278",
+      "row": 278,
+      "name": "Unkeshwar",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "19.85591",
+      "lon": "78.25005",
+      "indexPage": 262,
+      "temperature": "42",
+      "profile": {
+        "pages": "30, 113",
+        "about": "Unkeshwar is listed among the thermal occurrences of the Godavari Valley geothermal province."
+      }
+    },
+    {
+      "id": "ganmeri-279",
+      "row": 279,
+      "name": "Ganmeri",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "19.85855",
+      "lon": "78.38414",
+      "indexPage": 262,
+      "temperature": "43.5"
+    },
+    {
+      "id": "kapeswari-dried-280",
+      "row": 280,
+      "name": "Kapeswari (dried)",
+      "region": "Maharashtra",
+      "kind": "Dry or blocked spring",
+      "lat": "19.8559",
+      "lon": "78.25005",
+      "indexPage": 262
+    },
+    {
+      "id": "salbardi-281",
+      "row": 281,
+      "name": "Salbardi",
+      "region": "Maharashtra",
+      "kind": "Thermal spring",
+      "lat": "21.42194",
+      "lon": "78.01102",
+      "context": "Satpura–Tapi",
+      "indexPage": 262,
+      "temperature": "38–42",
+      "profile": {
+        "pages": "154–155",
+        "about": "The atlas reports warm discharges at Salbardi in Amravati district, including outlets with occasional gas release.",
+        "origin": "The springs occupy a faulted junction. Drilling investigated the temperature gradient at depth."
+      }
+    },
+    {
+      "id": "sonapdeo-varla-282",
+      "row": 282,
+      "name": "Sonapdeo (Varla)",
+      "region": "Madhya Pradesh",
+      "kind": "Thermal spring",
+      "lat": "21.46513",
+      "lon": "75.1835",
+      "context": "Satpura–Tapi",
+      "indexPage": 262,
+      "temperature": "36.6",
+      "profile": {
+        "pages": "157–159",
+        "about": "Sonapdeo discharges through a gomukh outlet on the right bank of Tori Nala.",
+        "origin": "North–south basalt fractures appear to control the spring."
+      }
+    },
+    {
+      "id": "anhoni-283",
+      "row": 283,
+      "name": "Anhoni",
+      "region": "Madhya Pradesh",
+      "kind": "Thermal spring",
+      "lat": "22.5845",
+      "lon": "78.60452",
+      "indexPage": 262,
+      "temperature": "55.5",
+      "profile": {
+        "pages": "160–162",
+        "about": "The atlas reports a 55.5 °C spring at Anhoni in Chhindwara with weak sulphurous odour and gas release.",
+        "origin": "The survey describes local sandstone, clay and a dolerite dyke, with Gondwana strata in the wider field."
+      }
+    },
+    {
+      "id": "anhoni-samoni-284",
+      "row": 284,
+      "name": "Anhoni-Samoni",
+      "region": "Madhya Pradesh",
+      "kind": "Thermal spring",
+      "lat": "22.62844",
+      "lon": "78.34636",
+      "indexPage": 262,
+      "temperature": "38",
+      "profile": {
+        "pages": "160–162",
+        "about": "The Anhoni–Samoni spring feeds a bathing tank at the foot of the Pachmarhi hills. A separate nearby borehole yielded 50.3 °C water.",
+        "significance": "The spring has a documented use for bathing."
+      }
+    },
+    {
+      "id": "babeha-285",
+      "row": 285,
+      "name": "Babeha",
+      "region": "Madhya Pradesh",
+      "kind": "Thermal spring",
+      "lat": "22.73225",
+      "lon": "80.32225",
+      "indexPage": 262,
+      "temperature": "35",
+      "profile": {
+        "pages": "157–159",
+        "about": "Babeha emerges near a tributary of the Narmada in Mandla district. GSI reports a 35 °C spring in a concrete tank."
+      }
+    },
+    {
+      "id": "pippedi-286",
+      "row": 286,
+      "name": "Pippedi",
+      "region": "Madhya Pradesh",
+      "kind": "Thermal spring",
+      "lat": "24.13844",
+      "lon": "81.45061",
+      "aliases": [
+        "Pipredi",
+        "Umakund",
+        "Ganeshkund"
+      ],
+      "indexPage": 262,
+      "temperature": "39.9–41.5",
+      "profile": {
+        "pages": "157–159",
+        "about": "The atlas spells this locality Pipredi and describes two outlets, Umakund and Ganeshkund."
+      }
+    },
+    {
+      "id": "malki-north-block-287",
+      "row": 287,
+      "name": "Malki North Block",
+      "region": "Madhya Pradesh",
+      "kind": "Well or borehole",
+      "lat": "23.36886",
+      "lon": "81.4175",
+      "aliases": [
+        "Maiki North Block"
+      ],
+      "indexPage": 262,
+      "temperature": "33–41",
+      "profile": {
+        "pages": "157–159",
+        "about": "Called Maiki North in the atlas, this block in the Sohagpur coalfield has artesian wells and hand pumps.",
+        "origin": "Thermal water was encountered in boreholes drilled for coal exploration."
+      }
+    },
+    {
+      "id": "tatapani-288",
+      "row": 288,
+      "name": "Tatapani",
+      "region": "Chhattisgarh",
+      "kind": "Thermal spring",
+      "lat": "23.68719",
+      "lon": "83.64911",
+      "aliases": [
+        "Tattapani",
+        "Tatapani Balrampur"
+      ],
+      "feature": 5,
+      "indexPage": 262,
+      "temperature": "35–97",
+      "profile": {
+        "pages": "29, 163–175",
+        "about": "The Tatapani geothermal field in Balrampur has multiple spring and borehole outlets. The atlas reports spring temperatures reaching 97 °C in the field.",
+        "origin": "The field occupies the Son–Narmada–Tapi structural zone. Geochemical estimates indicate a warmer reservoir at depth.",
+        "significance": "GSI investigated the field through drilling and geophysical surveys and evaluated binary-cycle power generation."
+      }
+    },
+    {
+      "id": "jhor-289",
+      "row": 289,
+      "name": "Jhor",
+      "region": "Chhattisgarh",
+      "kind": "Thermal spring",
+      "lat": "23.59936",
+      "lon": "83.22916",
+      "indexPage": 262,
+      "temperature": "40–44",
+      "profile": {
+        "pages": "163",
+        "about": "GSI describes two springs in Jhor, with intermittent gas bubbles and a sulphurous odour.",
+        "origin": "Water flows through joints in the local rock within the Son Valley geothermal sector."
+      }
+    },
+    {
+      "id": "rajgir-makhdhum-290",
+      "row": 290,
+      "name": "Rajgir (Makhdhum)",
+      "region": "Bihar",
+      "kind": "Thermal spring",
+      "lat": "25.01328",
+      "lon": "85.41836",
+      "aliases": [
+        "Rajgir Makhdum",
+        "Makhdum Kund"
+      ],
+      "feature": 15,
+      "indexPage": 262,
+      "temperature": "35.6–41.2",
+      "profile": {
+        "pages": "181–182",
+        "about": "The Rajgir chapter records nine bathing kunds. This workbook point is labelled Makhdhum.",
+        "origin": "Springs emerge near the base of quartzite and phyllite hills and are controlled by a north–south fault.",
+        "significance": "The kunds are used for bathing and have religious significance."
+      }
+    },
+    {
+      "id": "tapoban-brahmkund-291",
+      "row": 291,
+      "name": "Tapoban (Brahmkund)",
+      "region": "Bihar",
+      "kind": "Thermal spring",
+      "lat": "24.91335",
+      "lon": "85.30944",
+      "aliases": [
+        "Tapovan Brahmkund"
+      ],
+      "indexPage": 262,
+      "temperature": "35.6–48.9",
+      "profile": {
+        "pages": "181–182",
+        "about": "The Rajgir group includes four Tapoban outlets in Bihar. This workbook point is labelled Brahmkund.",
+        "origin": "The group emerges at the base of the Rajgir–Jethian hills along a north–south fault."
+      }
+    },
+    {
+      "id": "agnikund-292",
+      "row": 292,
+      "name": "Agnikund",
+      "region": "Bihar",
+      "kind": "Thermal spring",
+      "lat": "25.00608",
+      "lon": "85.48947",
+      "indexPage": 262,
+      "temperature": "40.5",
+      "profile": {
+        "pages": "181–182",
+        "about": "Agnikund is a thermal spring in the Madhuban area of Bihar. The atlas also records warm water in nearby wells and hand pumps.",
+        "origin": "Local quartzite and phyllite are cut by structures that guide thermal outlets."
+      }
+    },
+    {
+      "id": "rishikund-293",
+      "row": 293,
+      "name": "Rishikund",
+      "region": "Bihar",
+      "kind": "Thermal spring",
+      "lat": "25.25711",
+      "lon": "86.52319",
+      "indexPage": 262,
+      "temperature": "34.7–44.1",
+      "profile": {
+        "pages": "183",
+        "about": "Rishikund has seven closely spaced thermal spouts in the Munger group.",
+        "origin": "The outlets emerge through steeply dipping grey to pink quartzite."
+      }
+    },
+    {
+      "id": "sitakund-294",
+      "row": 294,
+      "name": "Sitakund",
+      "region": "Bihar",
+      "kind": "Thermal spring",
+      "lat": "25.36833",
+      "lon": "86.5375",
+      "indexPage": 262,
+      "temperature": "30.2",
+      "profile": {
+        "pages": "183",
+        "about": "GSI recorded 30.2 °C in stagnant water at Sitakund and 58.8 °C in a separate nearby hand pump.",
+        "origin": "The site lies in Gangetic alluvium, unlike the neighbouring Munger springs in faulted metasediments."
+      }
+    },
+    {
+      "id": "bhimband-295",
+      "row": 295,
+      "name": "Bhimband",
+      "region": "Bihar",
+      "kind": "Thermal spring",
+      "lat": "25.06722",
+      "lon": "86.39352",
+      "indexPage": 262,
+      "temperature": "60.2–64.8",
+      "profile": {
+        "pages": "183",
+        "about": "Bhimband has four reported thermal spouts south of the Kharagpur hills.",
+        "origin": "Water rises along the intersection of two fault zones."
+      }
+    },
+    {
+      "id": "bhurka-296",
+      "row": 296,
+      "name": "Bhurka",
+      "region": "Bihar",
+      "kind": "Thermal spring",
+      "lat": "25.26047",
+      "lon": "86.52572",
+      "indexPage": 262,
+      "temperature": "41.2–46.2",
+      "profile": {
+        "pages": "183",
+        "about": "Bhurka and Maili Bhurka collectively have five documented outlets. The range applies to the combined group.",
+        "origin": "Quartzite, slate and phyllite are exposed near the springs."
+      }
+    },
+    {
+      "id": "majli-bhurka-297",
+      "row": 297,
+      "name": "Majli Bhurka",
+      "region": "Bihar",
+      "kind": "Thermal spring",
+      "lat": "25.2683",
+      "lon": "86.52733",
+      "indexPage": 262,
+      "temperature": "41.2–46.2",
+      "profile": {
+        "pages": "183",
+        "about": "The atlas calls this locality Maili Bhurka. The temperature range covers the combined Bhurka and Maili Bhurka group.",
+        "origin": "The outlets occur in an area of quartzite, slate and phyllite."
+      }
+    },
+    {
+      "id": "lakshmikund-298",
+      "row": 298,
+      "name": "Lakshmikund",
+      "region": "Bihar",
+      "kind": "Thermal spring",
+      "lat": "25.05",
+      "lon": "86.48333",
+      "indexPage": 262
+    },
+    {
+      "id": "shinghirikhi-299",
+      "row": 299,
+      "name": "Shinghirikhi",
+      "region": "Bihar",
+      "kind": "Thermal spring",
+      "lat": "25.13333",
+      "lon": "86.06667",
+      "indexPage": 262
+    },
+    {
+      "id": "bharari-300",
+      "row": 300,
+      "name": "Bharari",
+      "region": "Bihar",
+      "kind": "Thermal spring",
+      "lat": "25.11667",
+      "lon": "86.4",
+      "indexPage": 262
+    },
+    {
+      "id": "panchbhur-301",
+      "row": 301,
+      "name": "Panchbhur",
+      "region": "Bihar",
+      "kind": "Thermal spring",
+      "lat": "25.1",
+      "lon": "86.35",
+      "indexPage": 262
+    },
+    {
+      "id": "bhowrah-302",
+      "row": 302,
+      "name": "Bhowrah",
+      "region": "Bihar",
+      "kind": "Thermal spring",
+      "lat": "25.15",
+      "lon": "86.51667",
+      "indexPage": 262
+    },
+    {
+      "id": "bhumka-303",
+      "row": 303,
+      "name": "Bhumka",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.06667",
+      "lon": "87.41667",
+      "indexPage": 262
+    },
+    {
+      "id": "chitlo-304",
+      "row": 304,
+      "name": "Chitlo",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.66667",
+      "lon": "87.61667",
+      "indexPage": 262
+    },
+    {
+      "id": "indra-jurba-305",
+      "row": 305,
+      "name": "Indra Jurba",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "23.83333",
+      "lon": "85.5",
+      "indexPage": 262
+    },
+    {
+      "id": "jharwapani-306",
+      "row": 306,
+      "name": "Jharwapani",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.45",
+      "lon": "87.46667",
+      "indexPage": 262
+    },
+    {
+      "id": "katkamsandi-307",
+      "row": 307,
+      "name": "Katkamsandi",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.1",
+      "lon": "85.2",
+      "indexPage": 262
+    },
+    {
+      "id": "kawa-gangwani-308",
+      "row": 308,
+      "name": "Kawa Gangwani",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "23.71667",
+      "lon": "85.43333",
+      "indexPage": 262
+    },
+    {
+      "id": "nunbil-309",
+      "row": 309,
+      "name": "Nunbil",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.08333",
+      "lon": "87.21667",
+      "indexPage": 262
+    },
+    {
+      "id": "pakuria-310",
+      "row": 310,
+      "name": "Pakuria",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.5",
+      "lon": "87.75",
+      "indexPage": 263
+    },
+    {
+      "id": "pindarkund-311",
+      "row": 311,
+      "name": "Pindarkund",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.2",
+      "lon": "85.16667",
+      "indexPage": 263
+    },
+    {
+      "id": "rampur-312",
+      "row": 312,
+      "name": "Rampur",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.76667",
+      "lon": "87.4",
+      "indexPage": 263
+    },
+    {
+      "id": "sheopur-313",
+      "row": 313,
+      "name": "Sheopur",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "23.65",
+      "lon": "86.58333",
+      "indexPage": 263
+    },
+    {
+      "id": "surajholi-314",
+      "row": 314,
+      "name": "Surajholi",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "23.7",
+      "lon": "85",
+      "indexPage": 263
+    },
+    {
+      "id": "tanteshwari-315",
+      "row": 315,
+      "name": "Tanteshwari",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.05",
+      "lon": "87.28333",
+      "indexPage": 263
+    },
+    {
+      "id": "benti-316",
+      "row": 316,
+      "name": "Benti",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "23.78333",
+      "lon": "85.03333",
+      "indexPage": 263
+    },
+    {
+      "id": "susumpani-317",
+      "row": 317,
+      "name": "Susumpani",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.5",
+      "lon": "87.7",
+      "indexPage": 263
+    },
+    {
+      "id": "lau-lau-dah-318",
+      "row": 318,
+      "name": "Lau-lau dah",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "23.86406",
+      "lon": "87.36064",
+      "indexPage": 263
+    },
+    {
+      "id": "susina-319",
+      "row": 319,
+      "name": "Susina",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.29939",
+      "lon": "87.69553",
+      "indexPage": 263
+    },
+    {
+      "id": "nuchhari-320",
+      "row": 320,
+      "name": "Nuchhari",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "23.69663",
+      "lon": "86.78021",
+      "indexPage": 263
+    },
+    {
+      "id": "bogdar-321",
+      "row": 321,
+      "name": "Bogdar",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.11522",
+      "lon": "86.08813",
+      "indexPage": 263
+    },
+    {
+      "id": "bara-palasi-322",
+      "row": 322,
+      "name": "Bara Palasi",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.37681",
+      "lon": "87.20328",
+      "indexPage": 263,
+      "temperature": "59.7"
+    },
+    {
+      "id": "charak-323",
+      "row": 323,
+      "name": "Charak",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.02936",
+      "lon": "86.41164",
+      "indexPage": 263,
+      "temperature": "38.1"
+    },
+    {
+      "id": "dalahi-324",
+      "row": 324,
+      "name": "Dalahi",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.08436",
+      "lon": "87.29564",
+      "indexPage": 263,
+      "temperature": "47.3"
+    },
+    {
+      "id": "gandhonia-q45-325",
+      "row": 325,
+      "name": "Gandhonia (Q45)",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "23.83169",
+      "lon": "85.46611",
+      "indexPage": 263,
+      "temperature": "33.4"
+    },
+    {
+      "id": "jherburi-326",
+      "row": 326,
+      "name": "Jherburi",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "23.70608",
+      "lon": "86.77231",
+      "indexPage": 263,
+      "temperature": "32.7"
+    },
+    {
+      "id": "kanki-327",
+      "row": 327,
+      "name": "Kanki",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "23.74228",
+      "lon": "85.39314",
+      "indexPage": 263,
+      "temperature": "34.4"
+    },
+    {
+      "id": "katwidongal-328",
+      "row": 328,
+      "name": "Katwidongal",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.43278",
+      "lon": "87.46133",
+      "indexPage": 263,
+      "temperature": "32.2"
+    },
+    {
+      "id": "kesodih-329",
+      "row": 329,
+      "name": "Kesodih",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.19",
+      "lon": "86.01753",
+      "indexPage": 263,
+      "temperature": "50–53",
+      "profile": {
+        "pages": "188",
+        "about": "Kesodih belongs to the Surajkund group. GSI reports temperatures of 50–53 °C.",
+        "origin": "The atlas describes thermal outlets through fractured pegmatite veins in the area."
+      }
+    },
+    {
+      "id": "lapsiatand-330",
+      "row": 330,
+      "name": "Lapsiatand",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.04961",
+      "lon": "85.85339",
+      "indexPage": 263,
+      "temperature": "36.2"
+    },
+    {
+      "id": "phulsahari-331",
+      "row": 331,
+      "name": "Phulsahari",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.07314",
+      "lon": "87.16722",
+      "indexPage": 263,
+      "temperature": "33.9"
+    },
+    {
+      "id": "shivpur-332",
+      "row": 332,
+      "name": "Shivpur",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "23.66742",
+      "lon": "86.58083",
+      "indexPage": 263,
+      "temperature": "31.1"
+    },
+    {
+      "id": "sidpur-333",
+      "row": 333,
+      "name": "Sidpur",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.35408",
+      "lon": "87.63936",
+      "indexPage": 263,
+      "temperature": "47.2"
+    },
+    {
+      "id": "suraj-kund-334",
+      "row": 334,
+      "name": "Suraj Kund",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.14986",
+      "lon": "85.64525",
+      "aliases": [
+        "Surajkund",
+        "Surya Kund"
+      ],
+      "feature": 14,
+      "indexPage": 263,
+      "temperature": "31–88",
+      "profile": {
+        "pages": "185, 188–189",
+        "about": "Five kunds make up the Surajkund group at this locality in Hazaribagh. The hottest was measured at about 88 °C.",
+        "origin": "An east–west fault helps guide discharge. Isotope measurements support long subsurface circulation for part of the system.",
+        "significance": "GSI identifies Surajkund as one of Peninsular India’s hottest spring groups."
+      }
+    },
+    {
+      "id": "tantloi-335",
+      "row": 335,
+      "name": "Tantloi",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.04028",
+      "lon": "87.28439",
+      "indexPage": 263,
+      "temperature": "55.8–69",
+      "profile": {
+        "pages": "190–192",
+        "about": "Tantloi is part of a group of thermal springs in Dumka. The atlas describes gas release and alkaline thermal water.",
+        "origin": "A north-dipping east–west fault may carry warm water upward through crystalline rocks.",
+        "significance": "A helium-recovery pilot plant was established here."
+      }
+    },
+    {
+      "id": "duari-336",
+      "row": 336,
+      "name": "Duari",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.14039",
+      "lon": "85.15792",
+      "indexPage": 263,
+      "temperature": "48.9"
+    },
+    {
+      "id": "tatta-337",
+      "row": 337,
+      "name": "Tatta",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "23.75669",
+      "lon": "84.03169",
+      "indexPage": 263,
+      "temperature": "63.4–64.7",
+      "profile": {
+        "pages": "194",
+        "about": "Tatta is one of the Latehar thermal localities studied with Jarom.",
+        "origin": "The thermal area is associated with a fault or shear zone."
+      }
+    },
+    {
+      "id": "jarom-338",
+      "row": 338,
+      "name": "Jarom",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "23.82292",
+      "lon": "84.49178",
+      "indexPage": 263,
+      "temperature": "50–57",
+      "profile": {
+        "pages": "194",
+        "about": "Jarom is described under the Tatta and Tattapani spring group. The atlas reports a flow of 108 litres per minute.",
+        "origin": "The spring occurs in Proterozoic rocks near the major structural zone studied with Tatta."
+      }
+    },
+    {
+      "id": "mohanpur-339",
+      "row": 339,
+      "name": "Mohanpur",
+      "region": "Jharkhand",
+      "kind": "Well or borehole",
+      "lat": "24.65875",
+      "lon": "87.60013",
+      "indexPage": 263,
+      "temperature": "50.2",
+      "profile": {
+        "pages": "185, 194",
+        "about": "Mohanpur is a borehole thermal manifestation in the Sidpur group."
+      }
+    },
+    {
+      "id": "baramasia-340",
+      "row": 340,
+      "name": "Baramasia",
+      "region": "Jharkhand",
+      "kind": "Thermal spring",
+      "lat": "24.5",
+      "lon": "87.7",
+      "indexPage": 263
+    },
+    {
+      "id": "bakreshwar-341",
+      "row": 341,
+      "name": "Bakreshwar",
+      "region": "West Bengal",
+      "kind": "Thermal spring",
+      "lat": "23.88116",
+      "lon": "87.37566",
+      "feature": 4,
+      "indexPage": 263,
+      "temperature": "43–67.5",
+      "profile": {
+        "pages": "195–199",
+        "about": "Bakreshwar in Birbhum contains several thermal pools. GSI reports a combined discharge around 780 litres per minute.",
+        "origin": "The spring group lies in a north–south fault zone.",
+        "significance": "The springs are a religious and tourism site. The atlas records India’s first helium-extraction pilot plant at Bakreshwar."
+      }
+    },
+    {
+      "id": "panipahla-borehole-342",
+      "row": 342,
+      "name": "Panipahla (Borehole)",
+      "region": "West Bengal",
+      "kind": "Well or borehole",
+      "lat": "23.75931",
+      "lon": "86.98186",
+      "aliases": [
+        "Paniphala",
+        "Paniphala Borehole"
+      ],
+      "indexPage": 263,
+      "temperature": "61.7",
+      "profile": {
+        "pages": "195, 199",
+        "about": "Paniphala is a free-flowing borehole in the Damodar Valley. The atlas reports about 75 litres per minute.",
+        "origin": "The borehole lies in Raniganj Formation rocks of the Gondwana Supergroup."
+      }
+    },
+    {
+      "id": "attri-343",
+      "row": 343,
+      "name": "Attri",
+      "region": "Odisha",
+      "kind": "Thermal spring",
+      "lat": "20.20675",
+      "lon": "85.503",
+      "aliases": [
+        "Atri"
+      ],
+      "note": "The workbook longitude is 85.503° E. The GSI index prints 85°30′47.9″ E. The map link uses the workbook coordinate.",
+      "indexPage": 263,
+      "temperature": "57.7",
+      "profile": {
+        "pages": "203–204",
+        "about": "Attri is a single thermal outlet in Khordha district, with a reported flow of 233 litres per minute.",
+        "origin": "The spring emerges through laterite and alluvium near intersecting regional lineaments.",
+        "significance": "The Odisha Tourism Department developed the site for visitors."
+      }
+    },
+    {
+      "id": "tarabalo-344",
+      "row": 344,
+      "name": "Tarabalo",
+      "region": "Odisha",
+      "kind": "Thermal spring",
+      "lat": "20.25275",
+      "lon": "85.32983",
+      "aliases": [
+        "Tarabalo",
+        "Tarabala"
+      ],
+      "note": "The workbook longitude is 85.32983° E. The GSI index prints 85°19′10.7″ E. The map link uses the workbook coordinate.",
+      "indexPage": 263,
+      "temperature": "35.3–58.9",
+      "profile": {
+        "pages": "203–204",
+        "about": "GSI records eight warm outlets near Tarabalo village.",
+        "origin": "The cluster lies along a lineament near another set of regional fractures.",
+        "significance": "The Odisha Tourism Department developed the locality as a tourism site."
+      }
+    },
+    {
+      "id": "deulajhari-athmallik-345",
+      "row": 345,
+      "name": "Deulajhari (Athmallik)",
+      "region": "Odisha",
+      "kind": "Thermal spring",
+      "lat": "20.74442",
+      "lon": "84.49789",
+      "aliases": [
+        "Deulajhari",
+        "Deulajhori",
+        "Athmallik"
+      ],
+      "feature": 11,
+      "indexPage": 264,
+      "temperature": "36.5–60",
+      "profile": {
+        "pages": "207–208",
+        "about": "GSI reports twenty spouts and one thermal borewell at Deulajhari in the Mahanadi floodplain. Agni Kund is the hottest recorded outlet in the group.",
+        "origin": "Thermal water emerges near intersecting northwest–southeast and northeast–southwest fractures.",
+        "significance": "A 49 °C outlet is described at the Shiva temple."
+      }
+    },
+    {
+      "id": "badaberena-346",
+      "row": 346,
+      "name": "Badaberena",
+      "region": "Odisha",
+      "kind": "Thermal spring",
+      "lat": "21.13031",
+      "lon": "84.94531",
+      "indexPage": 264,
+      "temperature": "36–40"
+    },
+    {
+      "id": "taptapani-347",
+      "row": 347,
+      "name": "Taptapani",
+      "region": "Odisha",
+      "kind": "Thermal spring",
+      "lat": "19.48453",
+      "lon": "84.39375",
+      "aliases": [
+        "Taptapani Ganjam"
+      ],
+      "indexPage": 264,
+      "temperature": "42.7",
+      "profile": {
+        "pages": "205–206",
+        "about": "The atlas describes a sulphurous hot spring at Taptapani in Ganjam district. A nearby well also yielded warm water."
+      }
+    },
+    {
+      "id": "bankhol-348",
+      "row": 348,
+      "name": "Bankhol",
+      "region": "Odisha",
+      "kind": "Thermal spring",
+      "lat": "21.28333",
+      "lon": "85.3",
+      "indexPage": 264,
+      "temperature": "42–45"
+    },
+    {
+      "id": "boden-349",
+      "row": 349,
+      "name": "Boden",
+      "region": "Odisha",
+      "kind": "Thermal spring",
+      "lat": "20.2536",
+      "lon": "82.52824",
+      "indexPage": 264,
+      "temperature": "32"
+    },
+    {
+      "id": "magarmuhan-350",
+      "row": 350,
+      "name": "Magarmuhan",
+      "region": "Odisha",
+      "kind": "Thermal spring",
+      "lat": "21.23333",
+      "lon": "85.33333",
+      "indexPage": 264,
+      "temperature": "38"
+    },
+    {
+      "id": "agninundala-dry-351",
+      "row": 351,
+      "name": "Agninundala (Dry)",
+      "region": "Telangana",
+      "kind": "Dry or blocked spring",
+      "lat": "17.64089",
+      "lon": "80.94115",
+      "aliases": [
+        "Gundala",
+        "Agnigundala"
+      ],
+      "indexPage": 264,
+      "profile": {
+        "pages": "209",
+        "about": "The atlas lists Agnigundala, also called Gundala, among historical thermal springs that were reported dry."
+      }
+    },
+    {
+      "id": "bhadrachalam-352",
+      "row": 352,
+      "name": "Bhadrachalam",
+      "region": "Telangana",
+      "kind": "Thermal spring",
+      "lat": "17.66553",
+      "lon": "80.88641",
+      "indexPage": 264,
+      "temperature": "34"
+    },
+    {
+      "id": "bugga-1-dry-353",
+      "row": 353,
+      "name": "Bugga-1 (Dry)",
+      "region": "Telangana",
+      "kind": "Dry or blocked spring",
+      "lat": "17.91593",
+      "lon": "80.72492",
+      "indexPage": 264,
+      "profile": {
+        "pages": "209–212",
+        "about": "The atlas describes Bugga as a former surface spring that had dried before publication."
+      }
+    },
+    {
+      "id": "santhinagar-dry-354",
+      "row": 354,
+      "name": "Santhinagar (Dry)",
+      "region": "Telangana",
+      "kind": "Dry or blocked spring",
+      "lat": "17.97001",
+      "lon": "80.72912",
+      "indexPage": 264,
+      "profile": {
+        "pages": "209",
+        "about": "The atlas reports Santhinagar as a historical thermal spring that had dried."
+      }
+    },
+    {
+      "id": "pagaderu-gpdw-6a-355",
+      "row": 355,
+      "name": "Pagaderu (GPDW-6A)",
+      "region": "Telangana",
+      "kind": "Well or borehole",
+      "lat": "17.98003",
+      "lon": "80.71947",
+      "aliases": [
+        "Pagaderu",
+        "GPDW-6A",
+        "Manuguru geothermal field"
+      ],
+      "indexPage": 264,
+      "temperature": "81.1",
+      "profile": {
+        "pages": "209, 212, 223–226",
+        "about": "The atlas illustrates borehole GPDW-6A at Pagaderu in the Manuguru geothermal field.",
+        "origin": "Drilling in the Godavari graben revealed thermal water below the surface. The atlas relates the field to mapped Godavari faults.",
+        "significance": "The atlas documents a 20 kW pilot project at a separate Pagaderu borehole, MGR-4."
+      }
+    },
+    {
+      "id": "padgapuram-356",
+      "row": 356,
+      "name": "Padgapuram",
+      "region": "Telangana",
+      "kind": "Thermal spring",
+      "lat": "17.95",
+      "lon": "80.61667",
+      "indexPage": 264,
+      "temperature": "29"
+    },
+    {
+      "id": "togugodam-357",
+      "row": 357,
+      "name": "Togugodam",
+      "region": "Telangana",
+      "kind": "Thermal spring",
+      "lat": "17.96667",
+      "lon": "80.68333",
+      "indexPage": 264,
+      "temperature": "30"
+    },
+    {
+      "id": "koluvulu-358",
+      "row": 358,
+      "name": "Koluvulu",
+      "region": "Telangana",
+      "kind": "Thermal spring",
+      "lat": "17.13333",
+      "lon": "80.61667",
+      "indexPage": 264,
+      "temperature": "30"
+    },
+    {
+      "id": "janampeta-359",
+      "row": 359,
+      "name": "Janampeta",
+      "region": "Telangana",
+      "kind": "Thermal spring",
+      "lat": "17.1",
+      "lon": "80.71667",
+      "indexPage": 264,
+      "temperature": "29"
+    },
+    {
+      "id": "malavaram-360",
+      "row": 360,
+      "name": "Malavaram",
+      "region": "Telangana",
+      "kind": "Thermal spring",
+      "lat": "17.05",
+      "lon": "80.7",
+      "indexPage": 264,
+      "temperature": "29"
+    },
+    {
+      "id": "manuguru-borehole-361",
+      "row": 361,
+      "name": "Manuguru Borehole",
+      "region": "Telangana",
+      "kind": "Well or borehole",
+      "lat": "17.94444",
+      "lon": "80.77456",
+      "indexPage": 264,
+      "temperature": "36–48",
+      "profile": {
+        "pages": "209–212, 223–226",
+        "about": "The workbook identifies this point as a Manuguru borehole. The wider field contains geothermal water encountered during coal and geothermal exploration.",
+        "origin": "The field lies close to mapped faults in the Godavari graben.",
+        "significance": "GSI and its collaborators investigated the field for binary-cycle power generation."
+      }
+    },
+    {
+      "id": "irde-362",
+      "row": 362,
+      "name": "Irde",
+      "region": "Karnataka",
+      "kind": "Dry or blocked spring",
+      "lat": "12.68038",
+      "lon": "75.19694",
+      "indexPage": 264,
+      "profile": {
+        "pages": "230–231",
+        "about": "The atlas reports that the Irde spring on the south bank of the Badanadka River had dried. A separate irrigation borewell nearby discharges water at 37.6 °C."
+      }
+    },
+    {
+      "id": "bandaru-363",
+      "row": 363,
+      "name": "Bandaru",
+      "region": "Karnataka",
+      "kind": "Thermal spring",
+      "lat": "12.86844",
+      "lon": "75.3293",
+      "disambiguate": true,
+      "indexPage": 264,
+      "temperature": "37.4",
+      "profile": {
+        "pages": "230–231",
+        "about": "The atlas reports an outlet on the south bank of the Netravati River near Bandaru and a second outlet nearby."
+      }
+    },
+    {
+      "id": "bandaru-364",
+      "row": 364,
+      "name": "Bandaru",
+      "region": "Karnataka",
+      "kind": "Thermal spring",
+      "lat": "12.86836",
+      "lon": "75.32988",
+      "disambiguate": true,
+      "indexPage": 264,
+      "temperature": "37.3",
+      "profile": {
+        "pages": "230–231",
+        "about": "The atlas documents two closely spaced outlets at Bandaru. This workbook point corresponds to the more northerly and easterly outlet, reported at 37.3 °C."
+      }
+    },
+    {
+      "id": "warkallai-365",
+      "row": 365,
+      "name": "Warkallai",
+      "region": "Kerala",
+      "kind": "Mineral spring",
+      "lat": "8.73333",
+      "lon": "76.7",
+      "aliases": [
+        "Varkala",
+        "Papanasam"
+      ],
+      "indexPage": 264,
+      "temperature": "25–28.8",
+      "profile": {
+        "pages": "232",
+        "about": "The atlas uses the name Varkala and describes Papanasam spring and nearby mineral outlets.",
+        "origin": "The spring area is underlain by laterite, sands, clay and lignite."
+      }
+    },
+    {
+      "id": "kurakkod-366",
+      "row": 366,
+      "name": "Kurakkod",
+      "region": "Kerala",
+      "kind": "Mineral spring",
+      "lat": "8.61389",
+      "lon": "76.85",
+      "indexPage": 264,
+      "temperature": "29.4",
+      "profile": {
+        "pages": "232",
+        "about": "The Kurakkod mineral spring issues at the foot of laterite hills along the Kerala coast."
+      }
+    },
+    {
+      "id": "aranthangi-367",
+      "row": 367,
+      "name": "Aranthangi",
+      "region": "Tamil Nadu",
+      "kind": "Well or borehole",
+      "lat": "10.16302",
+      "lon": "78.99625",
+      "indexPage": 264,
+      "temperature": "38.7"
+    },
+    {
+      "id": "perungudi-368",
+      "row": 368,
+      "name": "Perungudi",
+      "region": "Tamil Nadu",
+      "kind": "Well or borehole",
+      "lat": "10.15206",
+      "lon": "78.06276",
+      "indexPage": 264,
+      "temperature": "41.1"
+    },
+    {
+      "id": "piranthani-369",
+      "row": 369,
+      "name": "Piranthani",
+      "region": "Tamil Nadu",
+      "kind": "Well or borehole",
+      "lat": "10.05208",
+      "lon": "79.06588",
+      "indexPage": 264,
+      "temperature": "38.8"
+    },
+    {
+      "id": "mimisal-370",
+      "row": 370,
+      "name": "Mimisal",
+      "region": "Tamil Nadu",
+      "kind": "Well or borehole",
+      "lat": "9.92324",
+      "lon": "79.14643",
+      "indexPage": 264,
+      "temperature": "39.7"
+    },
+    {
+      "id": "kottaipattinam-371",
+      "row": 371,
+      "name": "Kottaipattinam",
+      "region": "Tamil Nadu",
+      "kind": "Well or borehole",
+      "lat": "9.98001",
+      "lon": "79.19724",
+      "indexPage": 264,
+      "temperature": "38.7"
+    },
+    {
+      "id": "kuttumavadi-372",
+      "row": 372,
+      "name": "Kuttumavadi",
+      "region": "Tamil Nadu",
+      "kind": "Well or borehole",
+      "lat": "10.12824",
+      "lon": "79.22409",
+      "indexPage": 264,
+      "temperature": "36.2"
+    },
+    {
+      "id": "krishnajipattinam-373",
+      "row": 373,
+      "name": "Krishnajipattinam",
+      "region": "Tamil Nadu",
+      "kind": "Well or borehole",
+      "lat": "10.10238",
+      "lon": "79.21966",
+      "indexPage": 264,
+      "temperature": "36.9"
+    },
+    {
+      "id": "manamelkudi-374",
+      "row": 374,
+      "name": "Manamelkudi",
+      "region": "Tamil Nadu",
+      "kind": "Well or borehole",
+      "lat": "10.03957",
+      "lon": "79.23175",
+      "indexPage": 264,
+      "temperature": "36.8"
+    },
+    {
+      "id": "nagudi-375",
+      "row": 375,
+      "name": "Nagudi",
+      "region": "Tamil Nadu",
+      "kind": "Well or borehole",
+      "lat": "10.15145",
+      "lon": "79.10993",
+      "indexPage": 264,
+      "temperature": "38.3"
+    },
+    {
+      "id": "thandalai-376",
+      "row": 376,
+      "name": "ThandalaI",
+      "region": "Andaman Nicobar Islands",
+      "kind": "Well or borehole",
+      "lat": "10.01371",
+      "lon": "79.05303",
+      "context": "Tamil Nadu",
+      "aliases": [
+        "Thandalai Tamil Nadu"
+      ],
+      "note": "The workbook groups this row with Andaman Nicobar Islands and gives 79.05303° E. The GSI index lists it under Tamil Nadu at 79°13′10.92″ E. The map link uses the workbook coordinate.",
+      "indexPage": 264,
+      "temperature": "34.5",
+      "profile": {
+        "pages": "233–235, 264",
+        "about": "The PDF lists Thandalai in the Tamil Nadu coastal thermal-water area. The workbook assigns it to Andaman Nicobar Islands."
+      }
+    },
+    {
+      "id": "baratang-mud-volcano-377",
+      "row": 377,
+      "name": "Baratang (Mud volcano)",
+      "region": "Andaman Nicobar Islands",
+      "kind": "Mud volcano",
+      "lat": "12.12947",
+      "lon": "92.79219",
+      "aliases": [
+        "Baratang Island"
+      ],
+      "feature": 6,
+      "indexPage": 264,
+      "temperature": "30–32",
+      "profile": {
+        "pages": "237, 242–244",
+        "about": "The atlas describes the Baratang visitor-site mud volcano emitting liquid mud, gas and rock fragments.",
+        "origin": "Mud and gas rise through fractures in the compressed sedimentary rocks of Middle Andaman.",
+        "significance": "It is the visitor-site locality among several separate Baratang-area mud volcanoes."
+      }
+    },
+    {
+      "id": "mirchi-tikri-mud-volcano-378",
+      "row": 378,
+      "name": "Mirchi Tikri (Mud volcano)",
+      "region": "Andaman Nicobar Islands",
+      "kind": "Mud volcano",
+      "lat": "12.07217",
+      "lon": "92.76042",
+      "indexPage": 264,
+      "temperature": "30–32",
+      "profile": {
+        "pages": "237, 242–244",
+        "about": "GSI describes three aligned mud vents near a mangrove creek in the Baratang area.",
+        "origin": "The vents discharge mud and gas through a structurally controlled pathway."
+      }
+    },
+    {
+      "id": "naya-gad-mud-volcano-379",
+      "row": 379,
+      "name": "Naya Gad (Mud volcano)",
+      "region": "Andaman Nicobar Islands",
+      "kind": "Mud volcano",
+      "lat": "12.2",
+      "lon": "92.77933",
+      "indexPage": 264,
+      "temperature": "30",
+      "profile": {
+        "pages": "237, 242–244",
+        "about": "The atlas describes a mud cone in the Naya Gad area that emitted mud, gas and fragments of sedimentary rock.",
+        "origin": "Mithakhari Group sediments and local fault pathways form the geological setting."
+      }
+    },
+    {
+      "id": "hatilevel-diglipur-mud-volcano-380",
+      "row": 380,
+      "name": "Hatilevel-Diglipur (Mud volcano)",
+      "region": "Andaman Nicobar Islands",
+      "kind": "Mud volcano",
+      "lat": "13.4",
+      "lon": "92.88333",
+      "aliases": [
+        "Hatilevel",
+        "Diglipur"
+      ],
+      "indexPage": 264,
+      "temperature": "28–32",
+      "profile": {
+        "pages": "237, 240–241",
+        "about": "Hatilevel–Diglipur is a group of mud-volcano vents in North Andaman. The atlas describes flows issuing from small cones.",
+        "origin": "The mud volcanoes occur in sedimentary rocks of the Namunagarh Formation along an active fault zone."
+      }
+    }
+  ]
+}
