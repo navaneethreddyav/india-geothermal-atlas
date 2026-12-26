@@ -210,7 +210,8 @@ async function initialize() {
     ({ sites, regions } = await response.json());
     sites.forEach(site => {
       site.names = [site.name, ...(site.aliases || [])].map(normalize);
-      site.search = normalize([site.name, site.region, site.kind, ...(site.aliases || []), site.lat, site.lon].join(" "));
+      const springTerms = site.kind.includes("spring") ? "hot springs" : "";
+      site.search = normalize([site.name, site.region, site.kind, springTerms, ...(site.aliases || []), site.lat, site.lon].join(" "));
     });
     sites.sort((a, b) => (a.feature || Infinity) - (b.feature || Infinity) || alphabet.compare(a.name, b.name));
     const count = fillSelect("region", "region");
