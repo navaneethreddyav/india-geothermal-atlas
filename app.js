@@ -91,7 +91,7 @@ function openSite(site) {
   cite("Measurements", profile.measurement?.pages);
   cite("Locality index", site.indexPage);
   cite("Regional setting", context?.pages);
-  const source = element("p", "Coordinates from workbook row " + site.row + ". " +
+  const source = element("p", "Source: Coordinates from workbook row " + site.row + ". " +
     (citations.length ? "GSI’s Geothermal Atlas of India (2022), PDF " + citations.join(" · ") + "." : ""), "source-note");
   get("site-content").replaceChildren(...content, source);
   if (!dialog.open) dialog.showModal();
@@ -217,16 +217,37 @@ function initMap() {
     return;
   }
   map = L.map("map", { scrollWheelZoom: false, minZoom: 2, maxZoom: 19, worldCopyJump: true }).setView([23, 80], 4);
-  const tiles = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
-    maxZoom: 19
-  }).addTo(map);
-  const instruction = get("map-message").textContent;
-  tiles.on("tileerror", () => {
-    get("map-message").textContent = "Some map tiles are unavailable. Site markers and Google Maps links remain usable.";
-  });
-  tiles.on("loading", () => { get("map-message").textContent = instruction; });
   markers = L.layerGroup().addTo(map);
+  loadEnglishBasemap();
+}
+
+async function loadEnglishBasemap() {
+  const message = get("map-message");
+  const instruction = message.textContent;
+  const unavailable = "The English basemap is unavailable. Site markers and Google Maps links remain usable.";
+  try {
+    if (!window.MaplibreGLLeaflet) throw new Error("Missing map renderer");
+    const response = await fetch("https://tiles.openfreemap.org/styles/liberty");
+    if (!response.ok) throw new Error("Basemap HTTP " + response.status);
+    const style = await response.json();
+    for (const layer of style.layers) {
+      if (layer.layout?.["text-field"]) {
+        // OpenMapTiles' legacy name_en can fall back to the local language.
+        layer.layout["text-field"] = ["coalesce", ["get", "name:en"], ""];
+      }
+    }
+    const basemap = MaplibreGLLeaflet.maplibreGL({ style, attributionControl: false }).addTo(map);
+    map.attributionControl.addAttribution(
+      '<a href="https://openfreemap.org/">OpenFreeMap</a> · ' +
+      '<a href="https://www.openmaptiles.org/">© OpenMapTiles</a> · ' +
+      '<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>'
+    );
+    const renderer = basemap.getMaplibreMap();
+    renderer.on("error", () => { message.textContent = unavailable; });
+    renderer.on("idle", () => { message.textContent = instruction; });
+  } catch {
+    message.textContent = unavailable;
+  }
 }
 
 async function initialize() {
