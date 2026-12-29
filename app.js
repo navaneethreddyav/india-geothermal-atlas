@@ -35,6 +35,68 @@ function labelFor(site) {
   return site.name + ", " + site.region + " (" + site.lat + ", " + site.lon + ")";
 }
 
+function renderAtlasTables(site) {
+  const section = element("section", "", "atlas-tables");
+  section.append(element("h3", "Reference tables"));
+  const index = site.atlasIndex;
+  if (index) {
+    const table = element("table", "", "atlas-index");
+    table.append(element("caption", "Locality index · PDF p. " + index.page));
+    const body = element("tbody");
+    const temperature = index.temperature?.replace(/^([\d.–]+)(.*)$/, "$1 °C$2");
+    const entries = [
+      ["Locality in the atlas", index.name],
+      ["Reported temperature", temperature || "Not listed"]
+    ];
+    for (const [label, value] of entries) {
+      const row = element("tr");
+      const heading = element("th", label);
+      heading.scope = "row";
+      row.append(heading, element("td", value));
+      body.append(row);
+    }
+    table.append(body);
+    const indexLink = element("a", "Open locality index scan ↗", "table-scan");
+    indexLink.href = "assets/atlas-tables/locality-" + index.page + ".webp";
+    indexLink.target = "_blank";
+    indexLink.rel = "noopener noreferrer";
+    section.append(table, indexLink);
+  }
+
+  const tables = site.atlasTables || [];
+  if (!tables.length) {
+    section.append(element("p", "This site’s profile draws on the locality index. A site-specific chemistry table is unavailable here.", "table-availability"));
+    return section;
+  }
+
+  const hint = element("p", "Swipe or scroll sideways to read every column. Open the scan to zoom in.", "table-availability");
+  section.append(hint);
+  for (const [position, reference] of tables.entries()) {
+    const details = element("details", "", "atlas-table");
+    details.open = position === 0;
+    const title = reference.label + " · Table " + reference.number;
+    const summary = element("summary", title);
+    summary.append(element("span", "PDF p. " + reference.page));
+    const viewport = element("div", "", "table-viewport");
+    viewport.tabIndex = 0;
+    viewport.setAttribute("role", "region");
+    viewport.setAttribute("aria-label", title);
+    const image = element("img");
+    image.src = "assets/atlas-tables/" + reference.file;
+    image.alt = title + " from the Geological Survey of India’s Geothermal Atlas of India";
+    image.loading = "lazy";
+    viewport.append(image);
+
+    const link = element("a", "Open table scan ↗", "table-scan");
+    link.href = image.src;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    details.append(summary, viewport, link);
+    section.append(details);
+  }
+  return section;
+}
+
 function openSite(site) {
   const profile = site.profile || {};
   const context = regions[site.context || site.region];
@@ -50,8 +112,13 @@ function openSite(site) {
     metrics.append(item);
   }
   const content = [title, location, metrics, mapsLink(site, true)];
+  if (profile.about) {
+    const about = element("section", "", "detail-section");
+    about.append(element("h3", "About this site"), element("p", profile.about));
+    content.push(about);
+  }
+  if (site.atlasIndex || site.atlasTables?.length) content.push(renderAtlasTables(site));
   for (const [heading, text] of [
-    ["About this site", profile.about],
     ["Geological origin", profile.origin],
     ["Significance", profile.significance],
     ["Historical field measurements", profile.measurement?.text],
@@ -251,7 +318,7 @@ async function loadEnglishBasemap() {
 
 async function initialize() {
   try {
-    const response = await fetch("sites.json");
+    const response = await fetch("sites.json?v=atlas-tables");
     if (!response.ok) throw new Error("HTTP " + response.status);
     ({ sites, regions, webSources = {} } = await response.json());
     sites.forEach(site => {

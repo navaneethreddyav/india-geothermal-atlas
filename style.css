@@ -108,3 +108,18 @@ dialog::backdrop { background: #11291fb0; }
   .select-field { flex: 1 1 135px; }
   #map { height: 345px; }
 }
+
+.atlas-tables { margin-top: 22px; }
+.atlas-tables h3 { font-size: 1.04rem; margin-bottom: 10px; }
+.atlas-index { width: 100%; border-spacing: 0; border: 1px solid var(--line); border-radius: 0 0 8px 8px; background: var(--white); font-size: .85rem; }
+.atlas-index caption { text-align: left; background: #e9f0e6; padding: 10px 12px; border-radius: 8px 8px 0 0; font-weight: 700; }
+.atlas-index th, .atlas-index td { text-align: left; vertical-align: top; padding: 9px 12px; }
+.atlas-index th { width: 50%; color: var(--muted); font-weight: 600; }
+.atlas-index tr + tr > * { border-top: 1px solid var(--line); }
+.table-availability { margin: 9px 0; color: var(--muted); font-size: .8rem; line-height: 1.45; }
+.atlas-table { margin-top: 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--white); }
+.atlas-table summary { cursor: pointer; padding: 10px 12px; border-radius: 7px; background: #e9f0e6; font-size: .85rem; font-weight: 700; }
+.atlas-table summary span { display: inline-block; margin-left: 8px; color: var(--muted); font-size: .75rem; font-weight: 500; }
+.table-viewport { overflow: auto; max-height: 320px; background: white; padding: 7px; }
+.table-viewport img { display: block; width: 1220px; max-width: none; }
+.table-scan { display: inline-block; padding: 9px 12px; color: var(--green); font-size: .8rem; font-weight: 700; }
