@@ -154,18 +154,17 @@ function renderMarkers() {
   }
   for (const group of locations.values()) {
     const first = group[0];
-    const count = group.length;
-    const size = count > 1 ? 21 : first.feature ? 17 : 12;
+    const shared = group.length > 1;
+    const size = first.feature ? 17 : 12;
     const marker = L.marker([Number(first.lat), Number(first.lon)], {
       icon: L.divIcon({
         className: "site-pin" + (first.feature ? " featured" : ""),
-        iconSize: [size, size],
-        html: count > 1 ? String(count) : ""
+        iconSize: [size, size]
       }),
-      title: count > 1 ? count + " sites at these coordinates" : labelFor(first),
-      zIndexOffset: count > 1 || first.feature ? 300 : 0
+      title: shared ? "View sites at these coordinates" : labelFor(first),
+      zIndexOffset: shared || first.feature ? 300 : 0
     });
-    if (count === 1) {
+    if (!shared) {
       marker.bindTooltip(element("span", first.name), { className: "site-tip", direction: "top" });
       marker.on("click", () => openSite(first));
     } else {
@@ -179,7 +178,7 @@ function renderMarkers() {
         item.append(button);
         list.append(item);
       }
-      box.append(element("strong", count + " sites at this pin"), list);
+      box.append(element("strong", "Sites at this location"), list);
       marker.bindPopup(box);
     }
     markers.addLayer(marker);
